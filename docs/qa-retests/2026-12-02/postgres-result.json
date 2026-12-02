@@ -1,0 +1,42 @@
+{
+  "passed": 7,
+  "failed": 0,
+  "total": 7,
+  "cases": [
+    {
+      "file": "tests/qa/integration/persistence.integration.ts",
+      "name": "QA PostgreSQL integration, no Prisma mocks rolls back a real failed transaction",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/integration/persistence.integration.ts",
+      "name": "QA PostgreSQL integration, no Prisma mocks serializes duplicate payment activation into one entitlement",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/integration/persistence.integration.ts",
+      "name": "QA PostgreSQL integration, no Prisma mocks does not overwrite a competing safety review",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/integration/persistence.integration.ts",
+      "name": "QA PostgreSQL integration, no Prisma mocks persists a real Brave Choice answer and actual correctness",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/integration/persistence.integration.ts",
+      "name": "QA PostgreSQL integration, no Prisma mocks applies unique email constraints under concurrent inserts",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/integration/races.integration.ts",
+      "name": "QA real concurrent quota invariants QA-BB-010 allows at most one mood check-in for concurrent same-day requests",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/integration/races.integration.ts",
+      "name": "QA real concurrent quota invariants QA-BB-019 never exceeds the free quota during concurrent submissions",
+      "status": "passed"
+    }
+  ]
+}

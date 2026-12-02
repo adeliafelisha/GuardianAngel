@@ -206,82 +206,89 @@ export async function submitBraveChoiceAnswerForUser({
     );
   }
 
-  const [userContext, quizUsedTodayBefore] = await Promise.all([
-    getUserQuizContext(userId),
-    countQuizUsageToday(userId, normalizedTimezone),
-  ]);
+  return prisma.$transaction(async (tx) => {
+    // Keep the quota read and write under the same per-user database lock.
+    await tx.$queryRaw`SELECT id FROM "user" WHERE id = ${userId} FOR UPDATE`;
+    const [userContext, quizUsedTodayBefore] = await Promise.all([
+      getUserQuizContext(userId, tx),
+      countQuizUsageToday(userId, normalizedTimezone, tx),
+    ]);
 
-  if (
-    !userContext.isPremium &&
-    quizUsedTodayBefore >= FREE_QUIZ_LIMIT_PER_DAY
-  ) {
-    throw new BraveChoiceServiceError(
-      `Batas ${FREE_QUIZ_LIMIT_PER_DAY} soal BraveChoice per hari sudah tercapai.`,
-      403,
-      "QUIZ_QUOTA_EXCEEDED",
+    if (
+      !userContext.isPremium &&
+      quizUsedTodayBefore >= FREE_QUIZ_LIMIT_PER_DAY
+    ) {
+      throw new BraveChoiceServiceError(
+        `Batas ${FREE_QUIZ_LIMIT_PER_DAY} soal BraveChoice per hari sudah tercapai.`,
+        403,
+        "QUIZ_QUOTA_EXCEEDED",
+      );
+    }
+
+    const question = await tx.quizQuestion.findUnique({
+      where: { id: questionId },
+      select: {
+        id: true,
+        ageSegment: true,
+        isActive: true,
+        correctOption: true,
+        explanationCorrect: true,
+        explanationIncorrect: true,
+      },
+    });
+
+    if (!question || !question.isActive) {
+      throw new BraveChoiceServiceError(
+        "Soal BraveChoice tidak ditemukan.",
+        404,
+        "QUESTION_NOT_FOUND",
+      );
+    }
+
+    if (question.ageSegment !== userContext.ageSegment) {
+      throw new BraveChoiceServiceError(
+        "Soal ini bukan untuk segmen usiamu.",
+        403,
+        "AGE_SEGMENT_MISMATCH",
+      );
+    }
+
+    const normalizedCorrectOption = normalizeOptionLabel(
+      question.correctOption,
     );
-  }
 
-  const question = await prisma.quizQuestion.findUnique({
-    where: { id: questionId },
-    select: {
-      id: true,
-      ageSegment: true,
-      isActive: true,
-      correctOption: true,
-      explanationCorrect: true,
-      explanationIncorrect: true,
-    },
-  });
+    if (!normalizedCorrectOption) {
+      throw new BraveChoiceServiceError(
+        "Data opsi jawaban pada soal tidak valid.",
+        500,
+        "INVALID_QUESTION_OPTION",
+      );
+    }
 
-  if (!question || !question.isActive) {
-    throw new BraveChoiceServiceError(
-      "Soal BraveChoice tidak ditemukan.",
-      404,
-      "QUESTION_NOT_FOUND",
-    );
-  }
+    const isCorrectSelection =
+      normalizedChosenOption === normalizedCorrectOption;
 
-  if (question.ageSegment !== userContext.ageSegment) {
-    throw new BraveChoiceServiceError(
-      "Soal ini bukan untuk segmen usiamu.",
-      403,
-      "AGE_SEGMENT_MISMATCH",
-    );
-  }
+    await tx.quizLog.create({
+      data: {
+        userId,
+        questionId: question.id,
+        chosenOption: normalizedChosenOption,
+        isCorrect: isCorrectSelection,
+      },
+    });
 
-  const normalizedCorrectOption = normalizeOptionLabel(question.correctOption);
+    const quizUsedToday = quizUsedTodayBefore + 1;
 
-  if (!normalizedCorrectOption) {
-    throw new BraveChoiceServiceError(
-      "Data opsi jawaban pada soal tidak valid.",
-      500,
-      "INVALID_QUESTION_OPTION",
-    );
-  }
-
-  const isCorrectSelection = normalizedChosenOption === normalizedCorrectOption;
-
-  await prisma.quizLog.create({
-    data: {
-      userId,
+    return {
       questionId: question.id,
       chosenOption: normalizedChosenOption,
       isCorrect: isCorrectSelection,
-    },
+      explanation: isCorrectSelection
+        ? question.explanationCorrect
+        : question.explanationIncorrect,
+      quizUsedToday,
+    };
   });
-
-  const quizUsedToday = quizUsedTodayBefore + 1;
-
-  return {
-    questionId: question.id,
-    chosenOption: normalizedChosenOption,
-    isCorrect: isCorrectSelection,
-    explanation: isCorrectSelection
-      ? question.explanationCorrect
-      : question.explanationIncorrect,
-    quizUsedToday,
-  };
 }
 
 export async function resetBraveChoiceProgressForUser({
@@ -301,8 +308,11 @@ export async function resetBraveChoiceProgressForUser({
   };
 }
 
-async function getUserQuizContext(userId: string): Promise<UserQuizContext> {
-  const user = await prisma.user.findUnique({
+async function getUserQuizContext(
+  userId: string,
+  db: Prisma.TransactionClient = prisma,
+): Promise<UserQuizContext> {
+  const user = await db.user.findUnique({
     where: { id: userId },
     select: {
       birthYear: true,
@@ -408,8 +418,12 @@ async function checkHasAvailableQuestion({
   return count > 0;
 }
 
-async function countQuizUsageToday(userId: string, timezone: string) {
-  const quizLogs = await prisma.quizLog.findMany({
+async function countQuizUsageToday(
+  userId: string,
+  timezone: string,
+  db: Prisma.TransactionClient = prisma,
+) {
+  const quizLogs = await db.quizLog.findMany({
     where: { userId },
     select: { createdAt: true },
   });

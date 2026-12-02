@@ -27,77 +27,79 @@ interface CreateMoodLogData {
 }
 
 export async function createMoodLog(data: CreateMoodLogData) {
-  const { userId, moodScore, note, timezone } = data;
-  const now = new Date();
+  return prisma.$transaction(async (tx) => {
+    const { userId, moodScore, note, timezone } = data;
+    // Serialize same-user submissions before reading the previous mood or streak.
+    await tx.$queryRaw`SELECT id FROM "user" WHERE id = ${userId} FOR UPDATE`;
+    const now = new Date();
 
-  // Tanggal saat ini menurut timezone user (e.g. "2024-03-03")
-  const currentDateLocal = getLocalDateString(now, timezone);
+    // Tanggal saat ini menurut timezone user (e.g. "2024-03-03")
+    const currentDateLocal = getLocalDateString(now, timezone);
 
-  // Buat boundary awal hari dan akhir hari (dalam UTC base)
-  // Untuk mempermudah filter, lebih baik kita mengandalkan date-only string manipulation,
-  // Tapi prisma butuh objek DateTime atau range.
-  // Karena kita simpan 'createdAt' di database (yang berbasis UTC),
-  // Untuk mengecek "Apakah ada submission HARI INI sesuai timezone user",
-  // Kita cek log terakhir dan bandingkan 'getLocalDateString' nya dengan current hari ini
+    // Buat boundary awal hari dan akhir hari (dalam UTC base)
+    // Untuk mempermudah filter, lebih baik kita mengandalkan date-only string manipulation,
+    // Tapi prisma butuh objek DateTime atau range.
+    // Karena kita simpan 'createdAt' di database (yang berbasis UTC),
+    // Untuk mengecek "Apakah ada submission HARI INI sesuai timezone user",
+    // Kita cek log terakhir dan bandingkan 'getLocalDateString' nya dengan current hari ini
 
-  const lastLog = await prisma.moodLog.findFirst({
-    where: { userId },
-    orderBy: { createdAt: "desc" },
-  });
+    const lastLog = await tx.moodLog.findFirst({
+      where: { userId },
+      orderBy: { createdAt: "desc" },
+    });
 
-  const user = await prisma.user.findUnique({
-    where: { id: userId },
-    select: { currentStreak: true },
-  });
+    const user = await tx.user.findUnique({
+      where: { id: userId },
+      select: { currentStreak: true },
+    });
 
-  if (!user) {
-    throw new Error("User tidak ditemukan.");
-  }
-
-  let finalStreak = user.currentStreak;
-
-  if (lastLog) {
-    const lastLogDateLocal = getLocalDateString(lastLog.createdAt, timezone);
-
-    if (lastLogDateLocal === currentDateLocal) {
-      throw new Error("Kamu sudah mengisi mood check-in hari ini.");
+    if (!user) {
+      throw new Error("User tidak ditemukan.");
     }
 
-    // Menghitung delta hari tanpa pusing oleh jam (menggunakan midnight UTC ref)
-    const currentRef = parseDateString(currentDateLocal);
-    const lastRef = parseDateString(lastLogDateLocal);
+    let finalStreak = user.currentStreak;
 
-    const diffTime = currentRef.getTime() - lastRef.getTime();
-    const diffDays = Math.round(diffTime / (1000 * 3600 * 24));
+    if (lastLog) {
+      const lastLogDateLocal = getLocalDateString(lastLog.createdAt, timezone);
 
-    if (diffDays === 1) {
-      // Mengisi di hari yang berurutan
-      finalStreak += 1;
-    } else if (diffDays > 1) {
-      // Bolong lebih dari 1 hari
+      if (lastLogDateLocal === currentDateLocal) {
+        throw new Error("Kamu sudah mengisi mood check-in hari ini.");
+      }
+
+      // Menghitung delta hari tanpa pusing oleh jam (menggunakan midnight UTC ref)
+      const currentRef = parseDateString(currentDateLocal);
+      const lastRef = parseDateString(lastLogDateLocal);
+
+      const diffTime = currentRef.getTime() - lastRef.getTime();
+      const diffDays = Math.round(diffTime / (1000 * 3600 * 24));
+
+      if (diffDays === 1) {
+        // Mengisi di hari yang berurutan
+        finalStreak += 1;
+      } else if (diffDays > 1) {
+        // Bolong lebih dari 1 hari
+        finalStreak = 1;
+      }
+    } else {
+      // Log pertama kali seumur hidup
       finalStreak = 1;
     }
-  } else {
-    // Log pertama kali seumur hidup
-    finalStreak = 1;
-  }
 
-  // Gunakan transaction untuk memastikan data integrity
-  const [newLog, updatedUser] = await prisma.$transaction([
-    prisma.moodLog.create({
+    // Gunakan transaction untuk memastikan data integrity
+    const newLog = await tx.moodLog.create({
       data: {
         userId,
         moodScore,
         note,
       },
-    }),
-    prisma.user.update({
+    });
+    const updatedUser = await tx.user.update({
       where: { id: userId },
       data: { currentStreak: finalStreak },
-    }),
-  ]);
+    });
 
-  return { newLog, updatedUser };
+    return { newLog, updatedUser };
+  });
 }
 
 export async function getMoodLogs(

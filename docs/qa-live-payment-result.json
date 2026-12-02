@@ -1,0 +1,25 @@
+{
+  "scope": "Real sandbox, no real money; provider settlement simulator not completed",
+  "results": [
+    {
+      "id": "PAY-LIVE-01",
+      "status": "PASS",
+      "scope": "Actual sandbox Snap token creation (token redacted)"
+    },
+    {
+      "id": "PAY-LIVE-02",
+      "status": "PASS",
+      "actual": "pending"
+    },
+    {
+      "id": "PAY-LIVE-03",
+      "status": "PASS",
+      "actual": "pending"
+    },
+    {
+      "id": "PAY-LIVE-04",
+      "status": "PASS",
+      "actual": "cancel"
+    }
+  ]
+}
