@@ -1,0 +1,123 @@
+{
+  "numTotalTestSuites": 4,
+  "numPassedTestSuites": 2,
+  "numFailedTestSuites": 2,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 7,
+  "numPassedTests": 5,
+  "numFailedTests": 2,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1796058459682,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA PostgreSQL integration, no Prisma mocks"],
+          "fullName": "QA PostgreSQL integration, no Prisma mocks rolls back a real failed transaction",
+          "status": "passed",
+          "title": "rolls back a real failed transaction",
+          "duration": 61.42990000000009,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA PostgreSQL integration, no Prisma mocks"],
+          "fullName": "QA PostgreSQL integration, no Prisma mocks serializes duplicate payment activation into one entitlement",
+          "status": "passed",
+          "title": "serializes duplicate payment activation into one entitlement",
+          "duration": 131.79370000000017,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA PostgreSQL integration, no Prisma mocks"],
+          "fullName": "QA PostgreSQL integration, no Prisma mocks does not overwrite a competing safety review",
+          "status": "passed",
+          "title": "does not overwrite a competing safety review",
+          "duration": 82.65950000000021,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA PostgreSQL integration, no Prisma mocks"],
+          "fullName": "QA PostgreSQL integration, no Prisma mocks persists a real Brave Choice answer and actual correctness",
+          "status": "passed",
+          "title": "persists a real Brave Choice answer and actual correctness",
+          "duration": 88.0341999999996,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA PostgreSQL integration, no Prisma mocks"],
+          "fullName": "QA PostgreSQL integration, no Prisma mocks applies unique email constraints under concurrent inserts",
+          "status": "passed",
+          "title": "applies unique email constraints under concurrent inserts",
+          "duration": 93.59119999999984,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1796058466686,
+      "endTime": 1796058467144.5913,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/integration/persistence.integration.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA real concurrent quota invariants"],
+          "fullName": "QA real concurrent quota invariants QA-BB-010 allows at most one mood check-in for concurrent same-day requests",
+          "status": "failed",
+          "title": "QA-BB-010 allows at most one mood check-in for concurrent same-day requests",
+          "duration": 577.6930999999995,
+          "failureMessages": [
+            "AssertionError: Same-day duplicate requests must not create multiple mood logs: expected 8 to be 1 // Object.is equality\n    at C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/integration/races.integration.ts:102:7\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at file:///C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/node_modules/.pnpm/@vitest+runner@4.1.2/node_modules/@vitest/runner/dist/chunk-artifact.js:1893:20"
+          ],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real concurrent quota invariants"],
+          "fullName": "QA real concurrent quota invariants QA-BB-019 never exceeds the free quota during concurrent submissions",
+          "status": "failed",
+          "title": "QA-BB-019 never exceeds the free quota during concurrent submissions",
+          "duration": 138.21579999999994,
+          "failureMessages": [
+            "AssertionError: Read-count then create must not bypass daily quota: expected 12 to be less than or equal to 5\n    at C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/integration/races.integration.ts:118:7\n    at processTicksAndRejections (node:internal/process/task_queues:104:5)\n    at file:///C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/node_modules/.pnpm/@vitest+runner@4.1.2/node_modules/@vitest/runner/dist/chunk-artifact.js:1893:20"
+          ],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1796058463915,
+      "endTime": 1796058464630.2158,
+      "status": "failed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/integration/races.integration.ts"
+    }
+  ]
+}

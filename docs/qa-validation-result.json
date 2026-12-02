@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-24",
+  "baseline": "dev 0e74c165b0afca856bbf2ba5e2486c3ceee9920f",
+  "checks": [
+    {
+      "name": "Next production build with QA environment",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "name": "TypeScript after build and generated type refresh",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    { "name": "ESLint full project", "status": "PASS", "exitCode": 0 },
+    {
+      "name": "Formatting changed QA files and documentation",
+      "status": "PASS",
+      "exitCode": 0
+    },
+    {
+      "name": "Fresh PostgreSQL deploy",
+      "status": "PASS",
+      "migrationCount": 15,
+      "database": "qa_migrations"
+    },
+    {
+      "name": "Migration result vs current Prisma schema",
+      "status": "PASS",
+      "exitCode": 0,
+      "difference": "none"
+    }
+  ],
+  "note": "Technical checks passing does not close the product defects in qa-findings.md. The first typecheck raced with build-generated files; the sequential final typecheck passed."
+}

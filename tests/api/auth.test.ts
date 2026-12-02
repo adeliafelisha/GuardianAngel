@@ -159,16 +159,16 @@ describe("Auth API Routes", () => {
       expect(mockGetPostLoginRedirect).toHaveBeenCalledWith("user1");
     });
 
-    it("Harus redirect ke /baseline jika user belum isi baseline", async () => {
+    it("Harus tetap ke /home ketika baseline opsional belum diisi", async () => {
       mockGetAuthId.mockResolvedValue("user2");
-      mockGetPostLoginRedirect.mockResolvedValue("/baseline");
+      mockGetPostLoginRedirect.mockResolvedValue("/home");
 
       const req = new Request("http://localhost/api/auth/post-login-status");
       const res = await GET_POST_LOGIN_STATUS(req);
 
       const json = await res.json();
       expect(json.isAuthenticated).toBe(true);
-      expect(json.nextRoute).toBe("/baseline");
+      expect(json.nextRoute).toBe("/home");
     });
 
     it("Harus redirect ke /mood jika user belum isi mood hari ini", async () => {

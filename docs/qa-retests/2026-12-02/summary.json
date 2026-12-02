@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Jakarta",
+  "scope": "Post-fix local QA; live providers not rerun",
+  "results": {
+    "unit": {
+      "passed": 766,
+      "failed": 0,
+      "total": 766
+    },
+    "postgres": {
+      "passed": 7,
+      "failed": 0,
+      "total": 7
+    },
+    "browser": {
+      "passed": 30,
+      "failed": 0,
+      "total": 30
+    }
+  }
+}

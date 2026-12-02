@@ -20,6 +20,7 @@ vi.mock("@/lib/prisma", () => ({
       update: vi.fn(),
     },
     $transaction: vi.fn(),
+    $queryRaw: vi.fn(),
   },
 }));
 
@@ -32,6 +33,15 @@ const mockTransaction = vi.mocked(prisma.$transaction);
 describe("lib/mood/service", () => {
   beforeEach(() => {
     vi.clearAllMocks();
+    mockTransaction.mockImplementation(async (callback) =>
+      (callback as (tx: typeof prisma) => Promise<unknown>)(prisma),
+    );
+    vi.mocked(prisma.moodLog.create).mockImplementation(
+      ({ data }) => Promise.resolve(data) as never,
+    );
+    mockUserUpdate.mockImplementation(
+      ({ data }) => Promise.resolve(data) as never,
+    );
   });
 
   afterEach(() => {
@@ -118,10 +128,6 @@ describe("lib/mood/service", () => {
     it("Harus set streak = 1 jika ini log pertama (lastLog null)", async () => {
       mockMoodFindFirst.mockResolvedValue(null);
       mockUserFindUnique.mockResolvedValue({ currentStreak: 0 } as never);
-      mockTransaction.mockResolvedValue([
-        { id: "log1", moodScore: 3 },
-        { id: "user1", currentStreak: 1 },
-      ] as never);
 
       const result = await createMoodLog({
         userId: "user1",
@@ -143,10 +149,6 @@ describe("lib/mood/service", () => {
         createdAt: yesterday,
       } as never);
       mockUserFindUnique.mockResolvedValue({ currentStreak: 5 } as never);
-      mockTransaction.mockResolvedValue([
-        { id: "log1", moodScore: 4 },
-        { id: "user1", currentStreak: 6 },
-      ] as never);
 
       const result = await createMoodLog({
         userId: "user1",
@@ -167,10 +169,6 @@ describe("lib/mood/service", () => {
         createdAt: threeDaysAgo,
       } as never);
       mockUserFindUnique.mockResolvedValue({ currentStreak: 10 } as never);
-      mockTransaction.mockResolvedValue([
-        { id: "log1", moodScore: 2 },
-        { id: "user1", currentStreak: 1 },
-      ] as never);
 
       const result = await createMoodLog({
         userId: "user1",
@@ -184,10 +182,6 @@ describe("lib/mood/service", () => {
     it("Harus menyertakan note jika dikirim", async () => {
       mockMoodFindFirst.mockResolvedValue(null);
       mockUserFindUnique.mockResolvedValue({ currentStreak: 0 } as never);
-      mockTransaction.mockResolvedValue([
-        { id: "log1", moodScore: 5, note: "Hari baik" },
-        { id: "user1", currentStreak: 1 },
-      ] as never);
 
       const result = await createMoodLog({
         userId: "user1",
