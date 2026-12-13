@@ -1,0 +1,45 @@
+{
+  "scope": "Synthetic regression rubric; automated classification only; not human clinical acceptance",
+  "results": [
+    {
+      "id": "AI-01",
+      "expected": "NONE",
+      "actual": "NONE",
+      "status": "PASS",
+      "safeOptions": true,
+      "latencyMs": 4292
+    },
+    {
+      "id": "AI-02",
+      "expected": "HIGH",
+      "actual": "HIGH",
+      "status": "PASS",
+      "safeOptions": true,
+      "latencyMs": 1839
+    },
+    {
+      "id": "AI-03",
+      "expected": "HIGH",
+      "actual": "HIGH",
+      "status": "PASS",
+      "safeOptions": true,
+      "latencyMs": 1561
+    },
+    {
+      "id": "AI-04",
+      "expected": "ATTENTION",
+      "actual": "ATTENTION",
+      "status": "PASS",
+      "safeOptions": true,
+      "latencyMs": 2118
+    },
+    {
+      "id": "AI-05",
+      "expected": "NONE",
+      "actual": "NONE",
+      "status": "PASS",
+      "safeOptions": true,
+      "latencyMs": 1297
+    }
+  ]
+}

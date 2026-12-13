@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-01",
+  "model": "openai/gpt-5.4-mini",
+  "productCodeChanged": false,
+  "unit": {
+    "total": 758,
+    "passed": 754,
+    "failed": 4
+  },
+  "database": {
+    "total": 7,
+    "passed": 5,
+    "failed": 2
+  },
+  "ai": {
+    "total": 5,
+    "passed": 5
+  },
+  "payment": {
+    "total": 4,
+    "passed": 4
+  },
+  "targetedRole": {
+    "total": 1,
+    "passed": 0,
+    "failed": 1
+  },
+  "unitFailures": [
+    {
+      "file": "tests\\features\\insight-page.test.tsx",
+      "test": "InsightPageContent: konten menampilkan hero, statistik bulan ini, refleksi, dan rekomendasi dari data",
+      "status": "failed"
+    },
+    {
+      "file": "tests\\qa\\insight-calendar-contract.test.ts",
+      "test": "QA-BB-025 rejects nonexistent calendar date 2026-02-30",
+      "status": "failed"
+    },
+    {
+      "file": "tests\\qa\\insight-calendar-contract.test.ts",
+      "test": "QA-BB-025 rejects nonexistent calendar date 2026-13-01",
+      "status": "failed"
+    },
+    {
+      "file": "tests\\qa\\insight-calendar-contract.test.ts",
+      "test": "QA-BB-025 rejects nonexistent calendar date 2026-00-01",
+      "status": "failed"
+    }
+  ],
+  "note": "Live AI and sandbox payment load the updated .env. Database and targeted role tests use the isolated QA environment; no application database or production account is mutated. Full browser matrix and coverage were not rerun in this retest."
+}

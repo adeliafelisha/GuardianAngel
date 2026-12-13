@@ -1,0 +1,35 @@
+{
+  "scope": "vitest.config.mts selected includes, not whole src",
+  "total": {
+    "lines": {
+      "total": 1081,
+      "covered": 1016,
+      "skipped": 0,
+      "pct": 93.98
+    },
+    "statements": {
+      "total": 1107,
+      "covered": 1039,
+      "skipped": 0,
+      "pct": 93.85
+    },
+    "functions": {
+      "total": 163,
+      "covered": 160,
+      "skipped": 0,
+      "pct": 98.15
+    },
+    "branches": {
+      "total": 739,
+      "covered": 629,
+      "skipped": 0,
+      "pct": 85.11
+    },
+    "branchesTrue": {
+      "total": 0,
+      "covered": 0,
+      "skipped": 0,
+      "pct": 100
+    }
+  }
+}

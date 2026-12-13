@@ -1,0 +1,150 @@
+{
+  "numTotalTestSuites": 2,
+  "numPassedTestSuites": 2,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 11,
+  "numPassedTests": 11,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1795518305457,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures handles SSE split at 1 bytes and UTF8 text",
+          "status": "passed",
+          "title": "handles SSE split at 1 bytes and UTF8 text",
+          "duration": 136.1837999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures handles SSE split at 2 bytes and UTF8 text",
+          "status": "passed",
+          "title": "handles SSE split at 2 bytes and UTF8 text",
+          "duration": 4.423900000000231,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures handles SSE split at 7 bytes and UTF8 text",
+          "status": "passed",
+          "title": "handles SSE split at 7 bytes and UTF8 text",
+          "duration": 2.774800000000141,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures handles SSE split at 64 bytes and UTF8 text",
+          "status": "passed",
+          "title": "handles SSE split at 64 bytes and UTF8 text",
+          "duration": 2.1720000000000255,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures accepts final event without trailing separator",
+          "status": "passed",
+          "title": "accepts final event without trailing separator",
+          "duration": 1.9790000000002692,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures propagates server event errors",
+          "status": "passed",
+          "title": "propagates server event errors",
+          "duration": 6.4758999999999105,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures rejects closed connection without done",
+          "status": "passed",
+          "title": "rejects closed connection without done",
+          "duration": 2.0724999999997635,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures rejects malformed done without treating the send as success",
+          "status": "passed",
+          "title": "rejects malformed done without treating the send as success",
+          "duration": 1.9111000000002605,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures rejects missing stream body",
+          "status": "passed",
+          "title": "rejects missing stream body",
+          "duration": 1.6449999999999818,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures forwards non-success response reason",
+          "status": "passed",
+          "title": "forwards non-success response reason",
+          "duration": 2.0098000000002685,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures does not hide a broken reader",
+          "status": "passed",
+          "title": "does not hide a broken reader",
+          "duration": 7.8366000000000895,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518308459,
+      "endTime": 1795518308628.8367,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/diary-stream-client.test.ts"
+    }
+  ]
+}

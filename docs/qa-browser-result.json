@@ -1,0 +1,1283 @@
+{
+  "config": {
+    "configFile": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\playwright.config.ts",
+    "rootDir": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/browser",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/test-results/qa/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "qa-chromium",
+        "name": "qa-chromium",
+        "testDir": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/browser",
+        "testIgnore": [],
+        "testMatch": ["**/*.@(spec|test).?(c|m)[jt]s?(x)"],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/test-results/qa/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "qa-webkit",
+        "name": "qa-webkit",
+        "testDir": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/browser",
+        "testIgnore": [],
+        "testMatch": ["**/*.@(spec|test).?(c|m)[jt]s?(x)"],
+        "timeout": 180000
+      },
+      {
+        "outputDir": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/test-results/qa/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "qa-mobile",
+        "name": "qa-mobile",
+        "testDir": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/browser",
+        "testIgnore": [],
+        "testMatch": ["**/*.@(spec|test).?(c|m)[jt]s?(x)"],
+        "timeout": 180000
+      }
+    ],
+    "quiet": false,
+    "reporter": [["line"], ["json"]],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.60.0",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "accessibility-smoke.spec.ts",
+      "file": "accessibility-smoke.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "QA-BB-033 login keyboard labels and mobile overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5202,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:16:18.364Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3a484c32c27bf70010f7-25a284eda1d9fa3b31d0",
+          "file": "accessibility-smoke.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "QA-BB-033 login keyboard labels and mobile overflow",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 11822,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('textbox', { name: 'Email', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Email', exact: true })\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('textbox', { name: 'Email', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Email', exact: true })\u001b[22m\n\n    at C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\accessibility-smoke.spec.ts:8:23",
+                    "location": {
+                      "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\accessibility-smoke.spec.ts",
+                      "column": 23,
+                      "line": 8
+                    },
+                    "snippet": "   6 |   const email = page.getByRole(\"textbox\", { name: \"Email\", exact: true }),\n   7 |     password = page.getByLabel(\"Password\", { exact: true });\n>  8 |   await expect(email).toBeVisible();\n     |                       ^\n   9 |   await expect(password).toBeVisible();\n  10 |   await email.focus();\n  11 |   await page.keyboard.press(\"Tab\");"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\accessibility-smoke.spec.ts",
+                        "column": 23,
+                        "line": 8
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('textbox', { name: 'Email', exact: true })\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('textbox', { name: 'Email', exact: true })\u001b[22m\n\n\n   6 |   const email = page.getByRole(\"textbox\", { name: \"Email\", exact: true }),\n   7 |     password = page.getByLabel(\"Password\", { exact: true });\n>  8 |   await expect(email).toBeVisible();\n     |                       ^\n   9 |   await expect(password).toBeVisible();\n  10 |   await email.focus();\n  11 |   await page.keyboard.press(\"Tab\");\n    at C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\accessibility-smoke.spec.ts:8:23"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:18:20.239Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "screenshot",
+                      "contentType": "image/png",
+                      "path": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\test-results\\qa\\artifacts\\accessibility-smoke-QA-BB--648e7--labels-and-mobile-overflow-qa-webkit\\test-failed-1.png"
+                    },
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\test-results\\qa\\artifacts\\accessibility-smoke-QA-BB--648e7--labels-and-mobile-overflow-qa-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\test-results\\qa\\artifacts\\accessibility-smoke-QA-BB--648e7--labels-and-mobile-overflow-qa-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\accessibility-smoke.spec.ts",
+                    "column": 23,
+                    "line": 8
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "3a484c32c27bf70010f7-0c2ffc2a67ccc6170fb0",
+          "file": "accessibility-smoke.spec.ts",
+          "line": 2,
+          "column": 5
+        },
+        {
+          "title": "QA-BB-033 login keyboard labels and mobile overflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6244,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:21.873Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "3a484c32c27bf70010f7-5fac39b73c7071186561",
+          "file": "accessibility-smoke.spec.ts",
+          "line": 2,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "admin-mutations.spec.ts",
+      "file": "admin-mutations.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "QA-BB-029 CMS create edit cancel delete persists through real server actions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12046,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:16:24.246Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b20bb071f781783ec2d0-856829cb8361589e498b",
+          "file": "admin-mutations.spec.ts",
+          "line": 25,
+          "column": 5
+        },
+        {
+          "title": "QA-BB-028 admin edits toggles premium and deletes only a dummy user",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 12498,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:16:36.341Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b20bb071f781783ec2d0-86dca80b77f80fc472ca",
+          "file": "admin-mutations.spec.ts",
+          "line": 106,
+          "column": 5
+        },
+        {
+          "title": "QA-BB-029 CMS create edit cancel delete persists through real server actions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 17153,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:18:36.295Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b20bb071f781783ec2d0-4ce68364821afb2ebb18",
+          "file": "admin-mutations.spec.ts",
+          "line": 25,
+          "column": 5
+        },
+        {
+          "title": "QA-BB-028 admin edits toggles premium and deletes only a dummy user",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 24966,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:18:53.734Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b20bb071f781783ec2d0-6f189c72c3115deb0e77",
+          "file": "admin-mutations.spec.ts",
+          "line": 106,
+          "column": 5
+        },
+        {
+          "title": "QA-BB-029 CMS create edit cancel delete persists through real server actions",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7455,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:28.657Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b20bb071f781783ec2d0-1631e429d1d234783303",
+          "file": "admin-mutations.spec.ts",
+          "line": 25,
+          "column": 5
+        },
+        {
+          "title": "QA-BB-028 admin edits toggles premium and deletes only a dummy user",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8082,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:36.154Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "b20bb071f781783ec2d0-26a58eecae9cc65a7e20",
+          "file": "admin-mutations.spec.ts",
+          "line": 106,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "authenticated.spec.ts",
+      "file": "authenticated.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "USER real session, authorization and logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 16010,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:16:48.934Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "54f44905dc7ce2cd4d41-1e12a8f313cc8885a885",
+          "file": "authenticated.spec.ts",
+          "line": 5,
+          "column": 7
+        },
+        {
+          "title": "ADMIN real session, authorization and logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 26156,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:17:05.049Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "54f44905dc7ce2cd4d41-cc0571c75488f928c6bb",
+          "file": "authenticated.spec.ts",
+          "line": 5,
+          "column": 7
+        },
+        {
+          "title": "guest cannot call protected API contracts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 480,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:17:31.266Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "54f44905dc7ce2cd4d41-87d6533db7ebd55a934f",
+          "file": "authenticated.spec.ts",
+          "line": 82,
+          "column": 5
+        },
+        {
+          "title": "USER real session, authorization and logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 19152,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:19:18.797Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "54f44905dc7ce2cd4d41-e932d21e257d52845fd8",
+          "file": "authenticated.spec.ts",
+          "line": 5,
+          "column": 7
+        },
+        {
+          "title": "ADMIN real session, authorization and logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 25586,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:19:37.995Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "54f44905dc7ce2cd4d41-1524448550cc207b03c1",
+          "file": "authenticated.spec.ts",
+          "line": 5,
+          "column": 7
+        },
+        {
+          "title": "guest cannot call protected API contracts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 219,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:03.655Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "54f44905dc7ce2cd4d41-5a96adfe4272c9bd61e9",
+          "file": "authenticated.spec.ts",
+          "line": 82,
+          "column": 5
+        },
+        {
+          "title": "USER real session, authorization and logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 11639,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:44.282Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "54f44905dc7ce2cd4d41-b7df7614ee75d391d7a9",
+          "file": "authenticated.spec.ts",
+          "line": 5,
+          "column": 7
+        },
+        {
+          "title": "ADMIN real session, authorization and logout",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 15353,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:55.956Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "54f44905dc7ce2cd4d41-fc7d82e796744f7d7cc8",
+          "file": "authenticated.spec.ts",
+          "line": 5,
+          "column": 7
+        },
+        {
+          "title": "guest cannot call protected API contracts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 191,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:21:11.345Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "54f44905dc7ce2cd4d41-1a9f019e311f108a71bb",
+          "file": "authenticated.spec.ts",
+          "line": 82,
+          "column": 5
+        }
+      ]
+    },
+    {
+      "title": "product-flow.spec.ts",
+      "file": "product-flow.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "QA-BB auth email verification, profile, password reset and token reuse",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5590,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:17:31.809Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-6b6aff7652225a27abdd",
+          "file": "product-flow.spec.ts",
+          "line": 73,
+          "column": 5
+        },
+        {
+          "title": "QA-BB baseline, mood, diary stream, ownership, signed payment and insight",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 13489,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:17:37.471Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-b8343f88262ac6baa91c",
+          "file": "product-flow.spec.ts",
+          "line": 128,
+          "column": 5
+        },
+        {
+          "title": "QA-BB ordinary account cannot grant itself admin privileges",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 3262,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts:282:63",
+                    "location": {
+                      "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts",
+                      "column": 63,
+                      "line": 282
+                    },
+                    "snippet": "  280 |     data: { role: \"admin\", isPremium: true },\n  281 |   });\n> 282 |   expect((await request.get(\"/api/admin/overview\")).status()).toBe(403);\n      |                                                               ^\n  283 | });\n  284 | test(\"QA-BB OAuth entry point and invalid callback do not authenticate\", async ({\n  285 |   request,"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts",
+                        "column": 63,
+                        "line": 282
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  280 |     data: { role: \"admin\", isPremium: true },\n  281 |   });\n> 282 |   expect((await request.get(\"/api/admin/overview\")).status()).toBe(403);\n      |                                                               ^\n  283 | });\n  284 | test(\"QA-BB OAuth entry point and invalid callback do not authenticate\", async ({\n  285 |   request,\n    at C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts:282:63"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:17:51.134Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\test-results\\qa\\artifacts\\product-flow-QA-BB-ordinar-8f079-ant-itself-admin-privileges-qa-chromium\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\test-results\\qa\\artifacts\\product-flow-QA-BB-ordinar-8f079-ant-itself-admin-privileges-qa-chromium\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts",
+                    "column": 63,
+                    "line": 282
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-01adbe5117b7d3eb6697",
+          "file": "product-flow.spec.ts",
+          "line": 274,
+          "column": 5
+        },
+        {
+          "title": "QA-BB OAuth entry point and invalid callback do not authenticate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-chromium",
+              "projectName": "qa-chromium",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 615,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:18:15.287Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-06ed04177581414b5295",
+          "file": "product-flow.spec.ts",
+          "line": 284,
+          "column": 5
+        },
+        {
+          "title": "QA-BB auth email verification, profile, password reset and token reuse",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4238,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:03.958Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-828df9b57abd31ebf802",
+          "file": "product-flow.spec.ts",
+          "line": 73,
+          "column": 5
+        },
+        {
+          "title": "QA-BB baseline, mood, diary stream, ownership, signed payment and insight",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5549,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:08.240Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-d47a2e3810218a6d8738",
+          "file": "product-flow.spec.ts",
+          "line": 128,
+          "column": 5
+        },
+        {
+          "title": "QA-BB ordinary account cannot grant itself admin privileges",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2354,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts:282:63",
+                    "location": {
+                      "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts",
+                      "column": 63,
+                      "line": 282
+                    },
+                    "snippet": "  280 |     data: { role: \"admin\", isPremium: true },\n  281 |   });\n> 282 |   expect((await request.get(\"/api/admin/overview\")).status()).toBe(403);\n      |                                                               ^\n  283 | });\n  284 | test(\"QA-BB OAuth entry point and invalid callback do not authenticate\", async ({\n  285 |   request,"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts",
+                        "column": 63,
+                        "line": 282
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  280 |     data: { role: \"admin\", isPremium: true },\n  281 |   });\n> 282 |   expect((await request.get(\"/api/admin/overview\")).status()).toBe(403);\n      |                                                               ^\n  283 | });\n  284 | test(\"QA-BB OAuth entry point and invalid callback do not authenticate\", async ({\n  285 |   request,\n    at C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts:282:63"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:13.853Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\test-results\\qa\\artifacts\\product-flow-QA-BB-ordinar-8f079-ant-itself-admin-privileges-qa-webkit\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\test-results\\qa\\artifacts\\product-flow-QA-BB-ordinar-8f079-ant-itself-admin-privileges-qa-webkit\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts",
+                    "column": 63,
+                    "line": 282
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-73f60b9ff6571b7d0d16",
+          "file": "product-flow.spec.ts",
+          "line": 274,
+          "column": 5
+        },
+        {
+          "title": "QA-BB OAuth entry point and invalid callback do not authenticate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-webkit",
+              "projectName": "qa-webkit",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 306,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:20:18.664Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-68462e6c483f3dc6e595",
+          "file": "product-flow.spec.ts",
+          "line": 284,
+          "column": 5
+        },
+        {
+          "title": "QA-BB auth email verification, profile, password reset and token reuse",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4010,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:21:11.592Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-cdd5c6b6c96e5b3c0ac5",
+          "file": "product-flow.spec.ts",
+          "line": 73,
+          "column": 5
+        },
+        {
+          "title": "QA-BB baseline, mood, diary stream, ownership, signed payment and insight",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4620,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:21:15.638Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-ee947083fbbba7be14ed",
+          "file": "product-flow.spec.ts",
+          "line": 128,
+          "column": 5
+        },
+        {
+          "title": "QA-BB ordinary account cannot grant itself admin privileges",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 1908,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts:282:63",
+                    "location": {
+                      "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts",
+                      "column": 63,
+                      "line": 282
+                    },
+                    "snippet": "  280 |     data: { role: \"admin\", isPremium: true },\n  281 |   });\n> 282 |   expect((await request.get(\"/api/admin/overview\")).status()).toBe(403);\n      |                                                               ^\n  283 | });\n  284 | test(\"QA-BB OAuth entry point and invalid callback do not authenticate\", async ({\n  285 |   request,"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts",
+                        "column": 63,
+                        "line": 282
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m403\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  280 |     data: { role: \"admin\", isPremium: true },\n  281 |   });\n> 282 |   expect((await request.get(\"/api/admin/overview\")).status()).toBe(403);\n      |                                                               ^\n  283 | });\n  284 | test(\"QA-BB OAuth entry point and invalid callback do not authenticate\", async ({\n  285 |   request,\n    at C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts:282:63"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:21:20.291Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\test-results\\qa\\artifacts\\product-flow-QA-BB-ordinar-8f079-ant-itself-admin-privileges-qa-mobile\\error-context.md"
+                    },
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\test-results\\qa\\artifacts\\product-flow-QA-BB-ordinar-8f079-ant-itself-admin-privileges-qa-mobile\\trace.zip"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\codes\\chodingan-sem-6\\PPL\\TemanTumbuh\\project-ppl-1\\tests\\qa\\browser\\product-flow.spec.ts",
+                    "column": 63,
+                    "line": 282
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-ed631d6e822e6f93a055",
+          "file": "product-flow.spec.ts",
+          "line": 274,
+          "column": 5
+        },
+        {
+          "title": "QA-BB OAuth entry point and invalid callback do not authenticate",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "qa-mobile",
+              "projectName": "qa-mobile",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 319,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-24T11:21:25.104Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f94eefc864c41bd6476d-318e047c5e8284cf2f18",
+          "file": "product-flow.spec.ts",
+          "line": 284,
+          "column": 5
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-24T11:16:15.586Z",
+    "duration": 310044.38200000004,
+    "expected": 26,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  }
+}

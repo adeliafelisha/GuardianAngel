@@ -12,6 +12,7 @@ import {
 import { cloneElement, type ReactElement } from "react";
 import {
   afterEach,
+  afterAll,
   beforeEach,
   describe,
   expect,
@@ -27,6 +28,10 @@ import {
 } from "@/features/insight/lib/insight-data";
 
 const toast = vi.hoisted(() => ({ success: vi.fn(), error: vi.fn() }));
+// Freeze Date only so async queries/timers still run normally, including at month boundaries.
+vi.useFakeTimers({ toFake: ["Date"] });
+vi.setSystemTime(new Date("2026-06-15T12:00:00Z"));
+afterAll(() => vi.useRealTimers());
 
 vi.mock("sonner", () => ({ toast }));
 vi.mock("next/image", () => ({

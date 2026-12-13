@@ -1,0 +1,368 @@
+{
+  "passed": 30,
+  "failed": 0,
+  "skipped": 0,
+  "flaky": 0,
+  "cases": [
+    {
+      "file": "accessibility-smoke.spec.ts",
+      "name": "accessibility-smoke.spec.ts > QA-BB-033 login keyboard labels and mobile overflow",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 25055
+        }
+      ]
+    },
+    {
+      "file": "accessibility-smoke.spec.ts",
+      "name": "accessibility-smoke.spec.ts > QA-BB-033 login keyboard labels and mobile overflow",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 12335
+        }
+      ]
+    },
+    {
+      "file": "accessibility-smoke.spec.ts",
+      "name": "accessibility-smoke.spec.ts > QA-BB-033 login keyboard labels and mobile overflow",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 7642
+        }
+      ]
+    },
+    {
+      "file": "admin-mutations.spec.ts",
+      "name": "admin-mutations.spec.ts > QA-BB-029 CMS create edit cancel delete persists through real server actions",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 14061
+        }
+      ]
+    },
+    {
+      "file": "admin-mutations.spec.ts",
+      "name": "admin-mutations.spec.ts > QA-BB-028 admin edits toggles premium and deletes only a dummy user",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 12137
+        }
+      ]
+    },
+    {
+      "file": "admin-mutations.spec.ts",
+      "name": "admin-mutations.spec.ts > QA-BB-029 CMS create edit cancel delete persists through real server actions",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 18858
+        }
+      ]
+    },
+    {
+      "file": "admin-mutations.spec.ts",
+      "name": "admin-mutations.spec.ts > QA-BB-028 admin edits toggles premium and deletes only a dummy user",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 22213
+        }
+      ]
+    },
+    {
+      "file": "admin-mutations.spec.ts",
+      "name": "admin-mutations.spec.ts > QA-BB-029 CMS create edit cancel delete persists through real server actions",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 9696
+        }
+      ]
+    },
+    {
+      "file": "admin-mutations.spec.ts",
+      "name": "admin-mutations.spec.ts > QA-BB-028 admin edits toggles premium and deletes only a dummy user",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 13469
+        }
+      ]
+    },
+    {
+      "file": "authenticated.spec.ts",
+      "name": "authenticated.spec.ts > USER real session, authorization and logout",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 23851
+        }
+      ]
+    },
+    {
+      "file": "authenticated.spec.ts",
+      "name": "authenticated.spec.ts > ADMIN real session, authorization and logout",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 20617
+        }
+      ]
+    },
+    {
+      "file": "authenticated.spec.ts",
+      "name": "authenticated.spec.ts > guest cannot call protected API contracts",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2374
+        }
+      ]
+    },
+    {
+      "file": "authenticated.spec.ts",
+      "name": "authenticated.spec.ts > USER real session, authorization and logout",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 24090
+        }
+      ]
+    },
+    {
+      "file": "authenticated.spec.ts",
+      "name": "authenticated.spec.ts > ADMIN real session, authorization and logout",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 28700
+        }
+      ]
+    },
+    {
+      "file": "authenticated.spec.ts",
+      "name": "authenticated.spec.ts > guest cannot call protected API contracts",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 559
+        }
+      ]
+    },
+    {
+      "file": "authenticated.spec.ts",
+      "name": "authenticated.spec.ts > USER real session, authorization and logout",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 17797
+        }
+      ]
+    },
+    {
+      "file": "authenticated.spec.ts",
+      "name": "authenticated.spec.ts > ADMIN real session, authorization and logout",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 23050
+        }
+      ]
+    },
+    {
+      "file": "authenticated.spec.ts",
+      "name": "authenticated.spec.ts > guest cannot call protected API contracts",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1254
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB auth email verification, profile, password reset and token reuse",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4011
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB baseline, mood, diary stream, ownership, signed payment and insight",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 10359
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB ordinary account cannot grant itself admin privileges",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 1628
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB OAuth entry point and invalid callback do not authenticate",
+      "project": "qa-chromium",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 201
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB auth email verification, profile, password reset and token reuse",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4421
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB baseline, mood, diary stream, ownership, signed payment and insight",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 5044
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB ordinary account cannot grant itself admin privileges",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2127
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB OAuth entry point and invalid callback do not authenticate",
+      "project": "qa-webkit",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 296
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB auth email verification, profile, password reset and token reuse",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 4388
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB baseline, mood, diary stream, ownership, signed payment and insight",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 6075
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB ordinary account cannot grant itself admin privileges",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 2277
+        }
+      ]
+    },
+    {
+      "file": "product-flow.spec.ts",
+      "name": "product-flow.spec.ts > QA-BB OAuth entry point and invalid callback do not authenticate",
+      "project": "qa-mobile",
+      "status": "expected",
+      "results": [
+        {
+          "status": "passed",
+          "duration": 217
+        }
+      ]
+    }
+  ]
+}
