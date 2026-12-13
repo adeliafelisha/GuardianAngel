@@ -1,0 +1,3837 @@
+{
+  "passed": 766,
+  "failed": 0,
+  "total": 766,
+  "cases": [
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak session kosong sebelum membaca alert",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak session kosong sebelum membaca alert",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak session kosong sebelum membaca alert",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API memeriksa role dari DB dan menolak pengguna biasa",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API memeriksa role dari DB dan menolak pengguna biasa",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API memeriksa role dari DB dan menolak pengguna biasa",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API mengembalikan email pemilik alert tanpa data percakapan atau profil lainnya",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API default OPEN/HIGH dan filter ATTENTION tidak membuka alert di luar HIGH",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: page=0",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: page=1.5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: page=Infinity",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: limit=51",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: limit=-1",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: status=BOGUS",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: riskLevel=NONE",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: category=BOGUS",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: include=messages",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak query tidak valid: userId=someone",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API detail hanya mendekripsi catatan review dan menampilkan nama admin reviewer",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API GET mengembalikan 404 untuk alert yang tidak tersedia",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API PATCH mengembalikan 404 untuk alert yang tidak tersedia",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak PATCH invalid atau field milik server",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak PATCH invalid atau field milik server",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak PATCH invalid atau field milik server",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak PATCH invalid atau field milik server",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak PATCH invalid atau field milik server",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak PATCH invalid atau field milik server",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak JSON rusak",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menyimpan reviewer dari session, waktu server, dan catatan terenkripsi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menerima catatan tepat 1000 karakter sesuai kontrak frontend",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API memungkinkan penghapusan catatan tanpa mengirim plaintext",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API memungkinkan penghapusan catatan tanpa mengirim plaintext",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API catatan yang tidak dikirim tetap dipertahankan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak transisi OPEN ke RESOLVED",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak transisi REVIEWED ke OPEN",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak transisi RESOLVED ke REVIEWED",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menolak versi form lama sebelum menulis",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API versi review selalu bertambah meskipun pembaruan terjadi dalam milidetik yang sama",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API menangani pembaruan bersamaan tanpa menimpa reviewer lain",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API dekripsi gagal tidak mengirim catatan atau ciphertext",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API dekripsi gagal tidak mengirim catatan atau ciphertext",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes Safety Alert API kegagalan enkripsi membatalkan perubahan review",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes GET /api/admin/overview Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes GET /api/admin/overview Harus return 403 jika user bukan admin",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes GET /api/admin/overview Harus return statistik dashboard jika user admin",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes GET /api/admin/quiz Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes GET /api/admin/quiz Harus return 403 jika user bukan admin",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes GET /api/admin/quiz Harus return list quiz untuk admin",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes GET /api/admin/users Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes GET /api/admin/users Harus return 403 jika user bukan admin",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/admin.test.ts",
+      "name": "Admin API Routes GET /api/admin/users Harus return users non-admin sesuai search filter dan pagination",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes POST /api/auth/check-email Harus return 400 jika email tidak dikirim",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes POST /api/auth/check-email Harus return 400 jika email bukan string",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes POST /api/auth/check-email Harus return exists: true jika email ditemukan di database",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes POST /api/auth/check-email Harus return exists: false jika email tidak ditemukan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes POST /api/auth/check-email Harus lowercase dan trim email sebelum query",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes POST /api/auth/check-email Harus return 500 jika terjadi error tak terduga",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes GET /api/auth/post-login-status Harus return isAuthenticated: false dan nextRoute: /login jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes GET /api/auth/post-login-status Harus return isAuthenticated: true dan nextRoute dari getPostLoginRedirect",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes GET /api/auth/post-login-status Harus tetap ke /home ketika baseline opsional belum diisi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes GET /api/auth/post-login-status Harus redirect ke /mood jika user belum isi mood hari ini",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/auth.test.ts",
+      "name": "Auth API Routes GET /api/auth/post-login-status Harus redirect ke /admin jika user adalah admin",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) GET /api/baseline Harus return 401 jika user belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) GET /api/baseline Harus mengembalikan data baseline user jika berhasil",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) GET /api/baseline Harus return 500 jika get baseline gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) POST /api/baseline Harus return 401 jika user belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) POST /api/baseline Harus return 400 jika payload tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) POST /api/baseline Harus return 400 jika jawaban baseline kurang dari 8",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) POST /api/baseline Harus return 400 jika jawaban baseline lebih dari 8",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) POST /api/baseline Harus return 200 jika payload valid dan berhasil disimpan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) POST /api/baseline Harus return 500 jika analyze baseline gagal saat POST",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) PATCH /api/baseline Harus return 200 dan mengupdate jika payload valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/baseline.test.ts",
+      "name": "Baseline API Routes (/api/baseline) PATCH /api/baseline Harus return 500 jika analyze baseline gagal saat PATCH",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice returns 401 for unauthenticated user",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice returns quiz payload when authenticated",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice returns service error when quiz service rejects with BraveChoiceServiceError",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice returns 500 when quiz service throws unexpected error",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice/status returns 401 when not authenticated",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice/status returns status payload when authenticated",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice/status returns service error from status service",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice/status returns 500 when status service throws unexpected error",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice/stats returns stats payload when authenticated",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice/stats returns 401 when not authenticated",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route GET /api/diary/brave-choice/stats returns 500 when stats service throws unexpected error",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route POST /api/diary/brave-choice stores answer and returns result",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route POST /api/diary/brave-choice returns 401 when not authenticated",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route POST /api/diary/brave-choice returns 400 when answer payload invalid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route POST /api/diary/brave-choice returns service error from submit service",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route POST /api/diary/brave-choice returns 500 when submit service throws unexpected error",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route POST /api/diary/brave-choice/reset returns 401 when not authenticated",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route POST /api/diary/brave-choice/reset resets progress for authenticated user",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route POST /api/diary/brave-choice/reset returns service error from reset service",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/brave-choice.test.ts",
+      "name": "BraveChoice API Route POST /api/diary/brave-choice/reset returns 500 when reset service throws unexpected error",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary-chat-starters.test.ts",
+      "name": "GET /api/diary/chat/starters memerlukan autentikasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary-chat-starters.test.ts",
+      "name": "GET /api/diary/chat/starters mengembalikan pesan pembuka yang dapat langsung dikirim ke chat",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary-chat-stream.test.ts",
+      "name": "POST /api/diary/chat/stream menolak request tanpa autentikasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary-chat-stream.test.ts",
+      "name": "POST /api/diary/chat/stream menolak payload kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary-chat-stream.test.ts",
+      "name": "POST /api/diary/chat/stream mengirim satu chunk sesudah output tervalidasi dan tersimpan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary-chat-stream.test.ts",
+      "name": "POST /api/diary/chat/stream mengirim error tanpa chunk bila validasi AI gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary-chat-stream.test.ts",
+      "name": "POST /api/diary/chat/stream mengembalikan 404 sebelum SSE bila diary tidak dimiliki pengguna",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary Harus return list diary sukses",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary Harus return 400 jika month invalid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary Harus return DiaryServiceError dari list diary",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary Harus return 500 jika list diary gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary/count Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary/count Harus return total count",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary/count Harus return 500 jika count gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary/[entryId]/messages Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary/[entryId]/messages Harus return list messages",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary/[entryId]/messages Harus return DiaryServiceError dari list messages",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes GET /api/diary/[entryId]/messages Harus return 500 jika list messages gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes POST /api/diary/chat Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes POST /api/diary/chat Harus return 400 jika payload invalid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes POST /api/diary/chat Harus return reply dari chat",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes POST /api/diary/chat Harus return DiaryServiceError dari send chat",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/diary.test.ts",
+      "name": "Diary API Routes POST /api/diary/chat Harus return 500 jika send chat gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes GET /api/insight Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes GET /api/insight Harus return insight map user jika berhasil",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes GET /api/insight Harus return 403 jika user bukan premium (InsightServiceError)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes GET /api/insight Harus return 500 jika terjadi error tak terduga",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes POST /api/insight/generate Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes POST /api/insight/generate Harus return 400 jika field date tidak dikirim",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes POST /api/insight/generate Harus return 400 jika date bukan string",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes POST /api/insight/generate Harus return 200 dan data insight jika berhasil",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes POST /api/insight/generate Harus return 400 jika insight untuk tanggal ini sudah ada",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes POST /api/insight/generate Harus return 403 jika user bukan premium",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes POST /api/insight/generate Harus return 400 jika tidak ada diary messages pada tanggal itu",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes POST /api/insight/generate Harus tetap berhasil meski timezone tidak dikirim",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/insight.test.ts",
+      "name": "Insight API Routes POST /api/insight/generate Harus return 500 jika terjadi error tak terduga",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Midtrans status verification memverifikasi status dan nominal melalui endpoint server Midtrans",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Midtrans status verification tidak menganggap status non-final sebagai pembayaran berhasil",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Midtrans status verification tidak menganggap status non-final sebagai pembayaran berhasil",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Midtrans status verification tidak menganggap status non-final sebagai pembayaran berhasil",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Midtrans status verification menolak bukti pembayaran yang tidak cocok dengan transaksi lokal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Midtrans status verification menolak bukti pembayaran yang tidak cocok dengan transaksi lokal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Midtrans status verification menolak bukti pembayaran yang tidak cocok dengan transaksi lokal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Midtrans status verification gagal aman saat provider tidak tersedia",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/cancel Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/cancel Harus return 404 jika tidak ada pembayaran pending",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/cancel Harus berhasil cancel dan return data pembayaran yang dibatalkan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/cancel Harus tetap cancel payment meski Midtrans return 404 (sudah expired di sana)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/cancel Harus return 500 jika Midtrans cancel gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification memproses ulang settlement lama yang belum membentuk subscription",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification tidak melaporkan sukses jika aktivasi gagal dalam transaksi pembayaran",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification menolak nominal yang berbeda meskipun signature valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification gagal aman jika server key tidak dikonfigurasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification Harus return 403 jika signature tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification Harus return 404 jika payment tidak ditemukan di database",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification Harus aktivasi subscription jika transaction_status = settlement",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification Harus aktivasi subscription jika transaction_status = capture dan fraud_status = accept",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification Harus set status challenge jika capture tapi fraud_status bukan accept",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification Harus update status cancel dan sync premium jika transaction_status = cancel",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification Harus update status expire dan sync premium jika transaction_status = expire",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification Harus update status pending jika transaction_status = pending",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment-cancel-notification.test.ts",
+      "name": "Payment API Routes POST /api/payment/notification Harus idempotent — skip jika payment sudah settlement dan incoming bukan settlement/capture",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment.test.ts",
+      "name": "Payment API Routes (/api/payment/create) POST /api/payment/create Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment.test.ts",
+      "name": "Payment API Routes (/api/payment/create) POST /api/payment/create Harus return 400 jika durasi tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment.test.ts",
+      "name": "Payment API Routes (/api/payment/create) POST /api/payment/create Harus return 200 dengan snap token jika valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment.test.ts",
+      "name": "Payment API Routes (/api/payment/create) POST /api/payment/create Harus menagih harga hemat sesuai durasi, sama dengan tampilan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment.test.ts",
+      "name": "Payment API Routes (/api/payment/create) POST /api/payment/create Harus return 404 jika user tidak ditemukan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment.test.ts",
+      "name": "Payment API Routes (/api/payment/create) POST /api/payment/create Harus return 500 jika create transaction gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/payment.test.ts",
+      "name": "Payment API Routes (/api/payment/create) POST /api/payment/create Harus return 409 jika user masih punya pembayaran pending",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/profile.test.ts",
+      "name": "Profile API Routes (/api/profile/security-state) GET /api/profile/security-state Harus return 401 jika user belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/profile.test.ts",
+      "name": "Profile API Routes (/api/profile/security-state) GET /api/profile/security-state Harus mengembalikan security state user",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/profile.test.ts",
+      "name": "Profile API Routes (/api/profile/security-state) GET /api/profile/security-state Harus return 500 jika security state gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/subscription.test.ts",
+      "name": "Subscription API Routes (/api/subscription/status) GET /api/subscription/status Harus return 401 jika belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/subscription.test.ts",
+      "name": "Subscription API Routes (/api/subscription/status) GET /api/subscription/status Harus mengembalikan status subscription user free",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/subscription.test.ts",
+      "name": "Subscription API Routes (/api/subscription/status) GET /api/subscription/status Harus mengembalikan status subscription user premium",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/subscription.test.ts",
+      "name": "Subscription API Routes (/api/subscription/status) GET /api/subscription/status Harus serialize pendingPayment grossAmount ke string",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/subscription.test.ts",
+      "name": "Subscription API Routes (/api/subscription/status) GET /api/subscription/status Harus return 500 jika subscription status gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "BraveChoiceModal menampilkan judul, situasi, petunjuk, dan kuota yang jelas",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "BraveChoiceModal pilihan dengan alternatif lebih aman: feedback suportif + langkah yang disarankan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "BraveChoiceModal pilihan yang direkomendasikan: manfaat spesifik tanpa label menilai",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "BraveChoiceModal CTA penutup mengikuti asal pembukaan modal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "BraveChoiceModal mencegah submit berulang dan menampilkan pesan bila jawaban gagal tersimpan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "BraveChoiceModal kuota habis menampilkan pesan netral dan opsi premium tanpa skenario",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "BraveChoiceModal gagal memuat skenario menampilkan pesan dan tombol coba lagi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "BraveChoiceModal fokus masuk ke dialog, Escape menutup, dan fokus kembali ke pemicu",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "buildBraveChoiceFeedback memakai materi existing tanpa mengubah rekomendasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/brave-choice-modal.test.tsx",
+      "name": "buildBraveChoiceFeedback memakai pembuka umum untuk kategori yang tidak dikenal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-baseline-card.test.tsx",
+      "name": "HomeDashboardBaselineCard tetap tampil saat baseline belum dikerjakan dengan CTA mulai",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-baseline-card.test.tsx",
+      "name": "HomeDashboardBaselineCard memakai warna teal palet mood untuk level Beginner",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-baseline-card.test.tsx",
+      "name": "HomeDashboardBaselineCard memakai warna amber palet mood untuk level Intermediate",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-dashboard-redesign.test.tsx",
+      "name": "Dashboard redesign — riwayat mood menandai hari ini, hari mendatang, dan detail catatan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-dashboard-redesign.test.tsx",
+      "name": "Dashboard redesign — riwayat mood navigasi minggu sebelumnya/berikutnya menyinkronkan rentang, pilihan, dan data",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-dashboard-redesign.test.tsx",
+      "name": "Dashboard redesign — riwayat mood melewati batas bulan dan tahun dengan tombol periode",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-dashboard-redesign.test.tsx",
+      "name": "Dashboard redesign — riwayat mood datepicker dapat memilih tanggal di bulan dan tahun lain",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-dashboard-redesign.test.tsx",
+      "name": "Dashboard redesign — riwayat mood minggu yang melintasi tahun menampilkan data dari kedua tahun",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-dashboard-redesign.test.tsx",
+      "name": "Dashboard redesign — riwayat mood menampilkan state gagal dimuat tanpa menganggap hari kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-dashboard-redesign.test.tsx",
+      "name": "Dashboard redesign — kartu & CTA menghubungkan CTA ke route dan flow existing untuk pengguna gratis",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-dashboard-redesign.test.tsx",
+      "name": "Dashboard redesign — kartu & CTA kartu Brave Choice setelah aktivitas memakai jumlah latihan dari stats",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/home-dashboard-redesign.test.tsx",
+      "name": "Dashboard redesign — kartu & CTA dropdown profil berisi profil, langganan, dan logout dengan konfirmasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/mood-checkin-palette.test.tsx",
+      "name": "mood check-in palette integration keeps icon, label and selection banner consistent for mood 1",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/mood-checkin-palette.test.tsx",
+      "name": "mood check-in palette integration keeps icon, label and selection banner consistent for mood 2",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/mood-checkin-palette.test.tsx",
+      "name": "mood check-in palette integration keeps icon, label and selection banner consistent for mood 3",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/mood-checkin-palette.test.tsx",
+      "name": "mood check-in palette integration keeps icon, label and selection banner consistent for mood 4",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/mood-checkin-palette.test.tsx",
+      "name": "mood check-in palette integration keeps icon, label and selection banner consistent for mood 5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/mood-checkin-palette.test.tsx",
+      "name": "mood check-in palette integration explains over-limit notes with an icon, linked error and disabled submission",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pb20-p0.test.tsx",
+      "name": "FE-02 shared controls keeps the default touch target, radius and shared keyboard focus treatment",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pb20-p0.test.tsx",
+      "name": "FE-02 shared controls does not activate a disabled button and provides explicit disabled colours",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pb20-p0.test.tsx",
+      "name": "FE-02 shared controls retains asChild links and caller props",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pb20-p0.test.tsx",
+      "name": "FE-02 shared controls toggles password visibility without submitting and follows disabled state",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pb20-p0.test.tsx",
+      "name": "FE-02 shared controls links a field error to its input and includes an icon and explanatory text",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pb20-p0.test.tsx",
+      "name": "FE-01 mood appearance preserves existing data and expressions retains all five labels and distinct face expressions with the blue-to-amber ramp",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "pricing content comes from the shared subscription rules derives price, durations and free limits from plans.ts",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "pricing content comes from the shared subscription rules explains the duration discounts in the payment FAQ",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "pricing content comes from the shared subscription rules keeps all four existing FAQ questions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "plan actions follow the user's subscription status offers safe default destinations before the status is known",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "plan actions follow the user's subscription status sends guests to register and offers login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "plan actions follow the user's subscription status sends free users to the existing checkout page",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "plan actions follow the user's subscription status marks the free plan as current for logged-in users",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "plan actions follow the user's subscription status shows renewal and the expiry date for active subscribers",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "plan actions follow the user's subscription status lets users resume an unfinished payment",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "FAQ accordion opens one answer at a time and works with the keyboard-accessible button",
+      "status": "passed"
+    },
+    {
+      "file": "tests/components/pricing-page.test.tsx",
+      "name": "FAQ accordion keeps the link inside the payment answer pointing to the subscription page",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "SafetyAlertsPage menampilkan metadata alert dengan tautan ke detail",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "SafetyAlertsPage menampilkan kolom email pengguna tanpa isi percakapan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "SafetyAlertsPage menampilkan empty state tanpa alert",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "SafetyAlertsPage membedakan empty state saat filter aktif dan bisa reset filter",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "SafetyAlertsPage memanggil onFilterChange saat filter dan halaman berubah",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "SafetyAlertDetailPage menonaktifkan tombol simpan sampai ada perubahan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "SafetyAlertDetailPage mengirim status dan catatan review yang diperbarui",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "SafetyAlertDetailPage menampilkan error dan keberhasilan penyimpanan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "SafetyAlertDetailPage menampilkan email pengguna tanpa isi percakapan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "safety alert filters mem-parse query string dan menolak nilai tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/admin-safety.test.tsx",
+      "name": "safety alert filters membangun URL API dengan nilai filter eksplisit",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/chat-bubble.test.tsx",
+      "name": "ChatBubble follow-up presentation highlights an AI question without rewriting its text",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/chat-bubble.test.tsx",
+      "name": "ChatBubble follow-up presentation keeps an ordinary AI reply on the normal surface",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/chat-bubble.test.tsx",
+      "name": "ChatBubble follow-up presentation does not treat a user's question as an AI follow-up",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/chat-bubble.test.tsx",
+      "name": "ChatBubble follow-up presentation shows the assistant name and timestamp only when requested",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — muat & navigasi memuat entri bulan ini, percakapan terpilih, dan streak",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — muat & navigasi memilih entri lama menampilkan isinya sebagai read-only",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — muat & navigasi tombol entri sebelumnya/berikutnya berpindah dan dinonaktifkan di ujung",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — muat & navigasi navigasi bulan memuat bulan lain dan menampilkan state kosong yang benar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — menulis mengirim pesan lewat tombol dan menampilkan balasan, input dikosongkan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — menulis Enter mengirim, Shift+Enter tidak",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — menulis gagal mengirim: menampilkan pesan error dan memulihkan isian",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — menulis entri hari ini yang kosong menampilkan hero dengan starter dari API",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — menulis paket gratis yang melewati batas sesi: input terkunci dan ada tautan upgrade",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — sidebar menampilkan kuota Brave Choice untuk paket gratis dan membuka modal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-page-client.test.tsx",
+      "name": "Diary redesign — sidebar tombol Hari Ini dan penutup drawer tersedia",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-right-page.test.tsx",
+      "name": "DiaryRightPage story starters mengisi input dari starter agar bisa diedit sebelum dikirim",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-right-page.test.tsx",
+      "name": "DiaryRightPage story starters menyembunyikan starter setelah pengguna mulai bercerita",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-right-page.test.tsx",
+      "name": "DiaryRightPage story starters tidak menawarkan starter untuk entri lama",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-right-page.test.tsx",
+      "name": "DiaryRightPage story starters tetap menyediakan input ketika pilihan awal gagal dimuat",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-safety-notice.test.tsx",
+      "name": "DiaryRightPage safety guidance menampilkan arahan keselamatan dengan kontak bantuan saat risiko HIGH",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-safety-notice.test.tsx",
+      "name": "DiaryRightPage safety guidance tidak menampilkan saran tindakan saat risiko HIGH",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-safety-notice.test.tsx",
+      "name": "DiaryRightPage safety guidance tetap membiarkan pengguna menulis saat risiko HIGH",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-safety-notice.test.tsx",
+      "name": "DiaryRightPage safety guidance tidak menampilkan arahan keselamatan saat risiko NONE atau ATTENTION",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-safety-notice.test.tsx",
+      "name": "DiaryRightPage safety guidance tidak menampilkan arahan keselamatan tanpa percakapan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-services-topics.test.ts",
+      "name": "diary frontend service metadata membaca beberapa topik dari endpoint pesan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-services-topics.test.ts",
+      "name": "diary frontend service metadata membaca topik terbaru dari event done chat stream",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-services-topics.test.ts",
+      "name": "diary frontend service metadata memakai mock structured output yang valid terhadap schema BE-03",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/diary-services-topics.test.ts",
+      "name": "diary frontend service metadata tidak menerima metadata percakapan yang tidak mengikuti kontrak API",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/home-week-utils.test.ts",
+      "name": "buildWeekForDate membangun minggu Minggu–Sabtu yang memuat tanggal di tahun lain",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/home-week-utils.test.ts",
+      "name": "buildWeekForDate hari tanpa catatan bernilai null, bukan skor netral atau nol",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/home-week-utils.test.ts",
+      "name": "buildWeekForDate menandai hari ini dan mengosongkan skor untuk tanggal mendatang",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/home-week-utils.test.ts",
+      "name": "buildWeekForDate sama dengan minggu terakhir buildWeeksFromLogs untuk hari ini",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/home-week-utils.test.ts",
+      "name": "getStartOfWeek mengembalikan hari Minggu pukul 00:00",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: konten menampilkan hero, statistik bulan ini, refleksi, dan rekomendasi dari data",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: konten mengurutkan rekomendasi dari prioritas tertinggi dengan label teks",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: konten menampilkan placeholder saat belum ada data mood",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: navigasi tanggal berpindah ke hari sebelumnya dan kembali",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: navigasi tanggal menonaktifkan tombol sebelumnya pada tanggal paling awal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: generate insight hari ini meminta konfirmasi lalu memanggil API generate dan memuat ulang",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: generate insight hari ini menutup dialog lewat overlay dan menawarkan kembali ke TemanCerita",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: generate insight hari ini menampilkan pesan error saat generate gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: generate insight hari ini tombol sekunder di bawah ringkasan membuka alur yang sama",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: kontrol header menampilkan penjelasan Insight lewat tombol info",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: kontrol header menaruh tombol insight dan info di luar hero, sebelum profil",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/insight-page.test.tsx",
+      "name": "InsightPageContent: kontrol header membuka menu profil dengan tautan profil dan tombol keluar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/subscription-client.test.tsx",
+      "name": "SubscriptionClient: pengguna Basic menampilkan paket Basic dan ajakan upgrade",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/subscription-client.test.tsx",
+      "name": "SubscriptionClient: pengguna Basic menampilkan harga tiap durasi dengan hemat yang dihitung otomatis",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/subscription-client.test.tsx",
+      "name": "SubscriptionClient: pengguna Basic memperbarui total dan tombol bayar saat durasi dipilih",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/subscription-client.test.tsx",
+      "name": "SubscriptionClient: pengguna Premium menampilkan masa aktif, sisa hari, dan tombol perpanjang",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/subscription-client.test.tsx",
+      "name": "SubscriptionClient: pembayaran tertunda dan status mengunci pilihan durasi dan memakai nominal tagihan yang tertunda",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/subscription-client.test.tsx",
+      "name": "SubscriptionClient: pembayaran tertunda dan status membatalkan pembayaran tertunda lewat API lalu menyegarkan halaman",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/subscription-client.test.tsx",
+      "name": "SubscriptionClient: pembayaran tertunda dan status menampilkan pesan error saat pembatalan gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/subscription-client.test.tsx",
+      "name": "SubscriptionClient: pembayaran tertunda dan status menampilkan pesan berhasil lalu kembali ke /subscription",
+      "status": "passed"
+    },
+    {
+      "file": "tests/features/subscription-client.test.tsx",
+      "name": "SubscriptionClient: pembayaran tertunda dan status menampilkan pesan pembayaran sedang diproses",
+      "status": "passed"
+    },
+    {
+      "file": "tests/nfr/non-functional-requirements.test.ts",
+      "name": "Non-Functional Requirements Security hardening NFR-SEC-001 mengaktifkan security headers untuk seluruh route",
+      "status": "passed"
+    },
+    {
+      "file": "tests/nfr/non-functional-requirements.test.ts",
+      "name": "Non-Functional Requirements Security hardening NFR-SEC-002 mengharuskan email verification untuk registrasi manual",
+      "status": "passed"
+    },
+    {
+      "file": "tests/nfr/non-functional-requirements.test.ts",
+      "name": "Non-Functional Requirements Security hardening NFR-SEC-003 membatasi implicit account linking ke provider Google yang dipercaya",
+      "status": "passed"
+    },
+    {
+      "file": "tests/nfr/non-functional-requirements.test.ts",
+      "name": "Non-Functional Requirements Privacy and data protection NFR-PRV-001 mengenkripsi konten diary melalui utility encrypt/decrypt",
+      "status": "passed"
+    },
+    {
+      "file": "tests/nfr/non-functional-requirements.test.ts",
+      "name": "Non-Functional Requirements Privacy and data protection NFR-PRV-002 insight tidak boleh mengutip data diary atau note mentah",
+      "status": "passed"
+    },
+    {
+      "file": "tests/nfr/non-functional-requirements.test.ts",
+      "name": "Non-Functional Requirements Reliability and validation NFR-REL-001 validasi input utama menolak payload tidak valid secara konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/nfr/non-functional-requirements.test.ts",
+      "name": "Non-Functional Requirements Reliability and validation NFR-PERF-001 validasi schema utama memenuhi budget performa lokal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/nfr/non-functional-requirements.test.ts",
+      "name": "Non-Functional Requirements Browser compatibility NFR-COMP-001 Playwright menjalankan smoke test di desktop dan mobile browser",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/baseline.service.test.ts",
+      "name": "lib/baseline/service getBaselineByUserId Harus return null jika baseline belum ada",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/baseline.service.test.ts",
+      "name": "lib/baseline/service getBaselineByUserId Harus return data baseline dengan label Beginner jika isBeginner = true",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/baseline.service.test.ts",
+      "name": "lib/baseline/service getBaselineByUserId Harus return label Intermediate jika isBeginner = false",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/baseline.service.test.ts",
+      "name": "lib/baseline/service analyzeAndSaveBaseline Harus jalankan inference dan simpan hasilnya ke DB",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/baseline.service.test.ts",
+      "name": "lib/baseline/service analyzeAndSaveBaseline Harus simpan label Intermediate jika inference return isBeginner = false",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.fail-closed.test.ts",
+      "name": "lib/encryption.fail-closed encrypts data with iv:authTag:ciphertext format",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.fail-closed.test.ts",
+      "name": "lib/encryption.fail-closed decrypts encrypted data back to the original text",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.fail-closed.test.ts",
+      "name": "lib/encryption.fail-closed uses a random IV for each encryption call",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.fail-closed.test.ts",
+      "name": "lib/encryption.fail-closed throws instead of returning plaintext when ENCRYPTION_KEY is missing",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.fail-closed.test.ts",
+      "name": "lib/encryption.fail-closed throws instead of returning plaintext when ENCRYPTION_KEY is invalid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.fail-closed.test.ts",
+      "name": "lib/encryption.fail-closed keeps decrypt backward-compatible for old plaintext values",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.fail-closed.test.ts",
+      "name": "lib/encryption.fail-closed throws instead of returning ciphertext when decryption fails",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption encrypt Harus return string terenkripsi dengan format iv:authTag:encrypted",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption encrypt Harus return hasil berbeda setiap kali (IV random)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption encrypt Harus gagal jika ENCRYPTION_KEY tidak ada",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption encrypt Harus gagal jika ENCRYPTION_KEY tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption decrypt Harus berhasil decrypt hasil dari encrypt",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption decrypt Harus return string asli jika bukan format enkripsi (tidak ada tanda ':')",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption decrypt Harus return string asli jika format salah (bukan 3 bagian)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption decrypt Harus gagal jika ciphertext rusak (authTag salah)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption decrypt Harus gagal jika key dekripsi berbeda",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption decrypt Harus return input langsung jika input falsy/kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption decrypt Harus bisa decrypt teks dengan karakter khusus dan unicode",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption decrypt Harus bisa encrypt dan decrypt string kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/encryption.test.ts",
+      "name": "lib/encryption decrypt strict mode menolak plaintext, input kosong, dan base64 yang dimodifikasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/get-post-login-redirect.test.ts",
+      "name": "lib/get-post-login-redirect Harus return /login jika user tidak ditemukan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/get-post-login-redirect.test.ts",
+      "name": "lib/get-post-login-redirect Harus return /admin jika user adalah admin",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/get-post-login-redirect.test.ts",
+      "name": "lib/get-post-login-redirect Harus return /register?completeProfile=1 jika profileFilled = false",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/get-post-login-redirect.test.ts",
+      "name": "lib/get-post-login-redirect Harus return /home walaupun baseline belum diisi, asalkan mood hari ini sudah",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/get-post-login-redirect.test.ts",
+      "name": "lib/get-post-login-redirect Tidak boleh lagi membaca baseline saat menentukan rute",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/get-post-login-redirect.test.ts",
+      "name": "lib/get-post-login-redirect Harus tetap return /mood jika mood hari ini belum diisi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/get-post-login-redirect.test.ts",
+      "name": "lib/get-post-login-redirect Harus return /mood walaupun baseline belum diisi, jika mood hari ini juga belum",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/get-post-login-redirect.test.ts",
+      "name": "lib/get-post-login-redirect Harus return /home jika profil dan mood hari ini sudah terisi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerSchema Harus valid dengan data yang benar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerSchema Harus gagal jika nama kurang dari 2 karakter",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerSchema Harus gagal jika email tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerSchema Harus gagal jika password kurang dari 8 karakter",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerSchema Harus gagal jika password tanpa huruf kapital",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerSchema Harus gagal jika password tanpa angka",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerSchema Harus gagal jika confirmPassword tidak cocok",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerSchema Harus gagal jika agreeToTerms bukan true",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerSchema Harus lowercase email otomatis",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerStep1Schema Harus valid dengan email, password, dan confirm yang benar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerStep1Schema Harus gagal jika password dan confirm tidak cocok",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerStep1Schema Harus gagal jika email tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerStep2Schema Harus valid dengan data yang benar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerStep2Schema Harus gagal jika gender tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerStep2Schema Harus gagal jika birthYear kurang dari 1950",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerStep2Schema Harus gagal jika birthYear bukan 4 digit angka",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations registerStep2Schema Harus valid untuk semua pilihan gender",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations loginSchema Harus valid dengan email dan password yang benar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations loginSchema Harus gagal jika email tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations loginSchema Harus gagal jika password kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations forgotPasswordSchema Harus valid dengan email yang benar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations forgotPasswordSchema Harus gagal jika email tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations resetPasswordSchema Harus valid jika password baru dan konfirmasi cocok",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations resetPasswordSchema Harus gagal jika konfirmasi tidak cocok",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations resetPasswordSchema Harus gagal jika password baru kurang dari 8 karakter",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations changePasswordSchema Harus valid jika semua field benar dan password berbeda",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations changePasswordSchema Harus gagal jika password baru sama dengan password lama",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations changePasswordSchema Harus gagal jika konfirmasi tidak cocok",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations changePasswordSchema Harus gagal jika currentPassword kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations moodCheckInSchema Harus valid dengan moodLevel 1-5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations moodCheckInSchema Harus gagal jika moodLevel kurang dari 1",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations moodCheckInSchema Harus gagal jika moodLevel lebih dari 5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations moodCheckInSchema Harus gagal jika moodLevel bukan bilangan bulat",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations moodCheckInSchema Harus valid dengan note opsional",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations moodCheckInSchema Harus valid dengan note tepat 100 kata",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations moodCheckInSchema Harus gagal jika note lebih dari 100 kata",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations diaryMessageSchema Harus valid dengan pesan yang benar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations diaryMessageSchema Harus gagal jika messageText kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations diaryMessageSchema Harus gagal jika messageText lebih dari 5000 karakter",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations profileUpdateSchema Harus valid jika semua field diisi dengan benar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations profileUpdateSchema Harus valid jika semua field kosong (semua opsional)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations profileUpdateSchema Harus gagal jika image bukan URL valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/validations.test.ts",
+      "name": "lib/validations profileUpdateSchema Harus gagal jika nama kurang dari 2 karakter",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects create before database access when admin check fails",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects update before database access when admin check fails",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects delete before database access when admin check fails",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects status before database access when admin check fails",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects premium before database access when admin check fails",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects invalid create {\"name\":\"\",\"email\":\"qa@example.invalid\"}",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects invalid create {\"name\":\"QA\",\"email\":\"invalid\"}",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects invalid create {\"name\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"email\":\"qa@example.invalid\"}",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts normalizes identity and creates a basic user without entitlement",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts does not write a duplicate email",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts creates linked payment and subscription for an admin premium grant",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts updates without duplicate entitlement when premium remains false",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts updates without duplicate entitlement when premium remains true",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts grants premium during update",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts revokes entitlement and sessions when updating to inactive basic",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects invalid update name",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects invalid update name",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects missing mutation target",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects missing mutation target",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts rejects missing mutation target",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts prevents self deletion",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts deletes the selected user and refreshes admin pages",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts toggles Aktif and invalidates sessions only on deactivation",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts toggles Nonaktif and invalidates sessions only on deactivation",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts toggles premium from false with matching subscription effect",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts toggles premium from true with matching subscription effect",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-actions.test.ts",
+      "name": "QA-WB-001 admin mutation contracts does not report success or refresh caches when transaction rejects",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-guard.test.ts",
+      "name": "QA admin access uses current database role rejects missing session before querying a user",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-guard.test.ts",
+      "name": "QA admin access uses current database role rejects missing or demoted admin despite cached session role",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-guard.test.ts",
+      "name": "QA admin access uses current database role rejects missing or demoted admin despite cached session role",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-guard.test.ts",
+      "name": "QA admin access uses current database role accepts only current admin and forwards request headers",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-guard.test.ts",
+      "name": "QA admin access uses current database role redirects unauthenticated server components to login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-guard.test.ts",
+      "name": "QA admin access uses current database role redirects a user away from admin pages",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/admin-guard.test.ts",
+      "name": "QA admin access uses current database role propagates infrastructure failure rather than treating it as an allowed admin",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks keeps privilege, entitlement and streak fields server-owned",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks normalizes configured origin",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks uses non-local public origin on Vercel",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks falls back to production deployment origin when Vercel app URL is local",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks rejects inactive account before session creation",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks preserves active session payload",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks does not query status when incoming session has no user ID",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks sends reset email with app token URL",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks uses fallback reset page for malformed provider URL",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks propagates reset delivery failure",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks includes exact verification URL in mail",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks cleans up registration when verification mail fails",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks does not synchronize picture for credential creation",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks keeps existing image rather than overwriting it",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks copies Google picture from ID-token payload on linked account creation",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks ignores missing/malformed ID token null",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks ignores missing/malformed ID token invalid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks ignores missing/malformed ID token header.%%%bad.signature",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/auth-hooks.test.ts",
+      "name": "QA auth production configuration hooks reads credential/Google state from actual account rows",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/baseline-negative.test.ts",
+      "name": "QA ONNX rejects missing-file",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/baseline-negative.test.ts",
+      "name": "QA ONNX rejects session-failure",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/baseline-negative.test.ts",
+      "name": "QA ONNX rejects bad-contract",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/baseline-negative.test.ts",
+      "name": "QA ONNX rejects missing-output",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/baseline-negative.test.ts",
+      "name": "QA ONNX rejects negative-label",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/baseline-negative.test.ts",
+      "name": "QA ONNX rejects fraction-label",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/baseline-negative.test.ts",
+      "name": "QA ONNX rejects unknown-label",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/baseline-negative.test.ts",
+      "name": "QA ONNX rejects empty-probabilities",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/baseline-runtime.test.ts",
+      "name": "QA-WB-004 loads the real ONNX model through production inference and reuses it",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook does not request authenticated status without user",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook synchronizes status and opens a loaded quiz",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook does not fetch a question after free quota reached",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook distinguishes exhausted pool from quota",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook exposes load failure and clears it on retry",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook returns false when answer is not saved",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook updates quota from persisted answer",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook does not cap premium at the free limit",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook resets progress then loads next question",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook retains exhausted state after reset failure",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-hook.test.tsx",
+      "name": "QA real Brave Choice hook clears modal state on close",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2014",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2013",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2009",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2008",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2002",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2001",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year null",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2027",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 1899",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence rejects missing user",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence counts usage by local day and excludes solved questions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence falls back safely for timezone undefined",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence falls back safely for timezone ",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence falls back safely for timezone Invalid/Timezone",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence stops free users at the quota without selecting a question",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence allows premium beyond the free quota",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence reports exhausted pool separately from exhausted quota",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence builds the selected question DTO deterministically",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence normalizes submitted option A and scores it",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence normalizes submitted option  a  and scores it",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence normalizes submitted option b and scores it",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence rejects invalid option  without writing",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence rejects invalid option C without writing",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence rejects invalid option optionA without writing",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence rejects unavailable or invalid question",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence rejects unavailable or invalid question",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence rejects unavailable or invalid question",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence rejects unavailable or invalid question",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence does not mask persistence failures",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence resets only the caller's progress",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence recomputes statistics from actual answers even after reset",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/brave-choice-service.test.ts",
+      "name": "QA-WB-003 real Brave Choice service with isolated persistence returns zero statistics without history",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-hook.test.tsx",
+      "name": "QA real useDiary send and recovery state loads entries, messages and starters",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-hook.test.tsx",
+      "name": "QA real useDiary send and recovery state does not send whitespace",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-hook.test.tsx",
+      "name": "QA real useDiary send and recovery state commits streaming reply and clears input",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-hook.test.tsx",
+      "name": "QA real useDiary send and recovery state prevents duplicate concurrent sends",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-hook.test.tsx",
+      "name": "QA real useDiary send and recovery state restores input on failed send with confirmed absent persistence",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-hook.test.tsx",
+      "name": "QA real useDiary send and recovery state blocks retry when reconciliation is also unavailable",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-hook.test.tsx",
+      "name": "QA real useDiary send and recovery state retains saved message without restoring duplicate input after disconnect",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-hook.test.tsx",
+      "name": "QA real useDiary send and recovery state ignores stale response after selecting another entry",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-hook.test.tsx",
+      "name": "QA real useDiary send and recovery state exposes starter failure without preventing diary access",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures handles SSE split at 1 bytes and UTF8 text",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures handles SSE split at 2 bytes and UTF8 text",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures handles SSE split at 7 bytes and UTF8 text",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures handles SSE split at 64 bytes and UTF8 text",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures accepts final event without trailing separator",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures propagates server event errors",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures rejects closed connection without done",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures rejects malformed done without treating the send as success",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures rejects missing stream body",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures forwards non-success response reason",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/diary-stream-client.test.ts",
+      "name": "QA streaming client framing and failures does not hide a broken reader",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/email-transport.test.ts",
+      "name": "QA SMTP transport boundaries rejects missing SMTP_HOST before creating transport",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/email-transport.test.ts",
+      "name": "QA SMTP transport boundaries rejects missing SMTP_USER before creating transport",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/email-transport.test.ts",
+      "name": "QA SMTP transport boundaries rejects missing SMTP_PASS before creating transport",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/email-transport.test.ts",
+      "name": "QA SMTP transport boundaries rejects invalid port",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/email-transport.test.ts",
+      "name": "QA SMTP transport boundaries forwards HTML and attachments with configured security",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/email-transport.test.ts",
+      "name": "QA SMTP transport boundaries propagates delivery failure",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-calendar-contract.test.ts",
+      "name": "QA-BB-025 rejects nonexistent calendar date 2026-02-30",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-calendar-contract.test.ts",
+      "name": "QA-BB-025 rejects nonexistent calendar date 2026-13-01",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-calendar-contract.test.ts",
+      "name": "QA-BB-025 rejects nonexistent calendar date 2026-00-01",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches accepts real calendar date 2024-02-29",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches accepts real calendar date 2026-02-28",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches accepts real calendar date 2000-02-29",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches accepts real calendar date 2026-12-31",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects impossible calendar date 2026-02-29",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects impossible calendar date 1900-02-29",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects impossible calendar date 2026-04-31",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches uses default timezone for undefined",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches uses default timezone for null",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches uses default timezone for ",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches uses default timezone for   ",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches trims supplied timezone",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects invalid date format 24-11-2026",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects invalid date format 2026-1-01",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects invalid date format invalid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects invalid date format ",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects basic entitlement before insight access",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects basic entitlement before insight access",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects existing insight without calling model",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches requires diary conversation",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches requires diary conversation",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches does not call model for whitespace-only decrypted messages",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects invalid model response  before persistence",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches rejects invalid model response not JSON before persistence",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches clamps score -3 to 1",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches clamps score 9 to 5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches clamps score 3.456 to 3.5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches limits recommendations and normalizes unknown priority",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches does not leak exact sensitive text in any persisted output",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches propagates model failure without writing",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches propagates decrypt failure before model access",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches does not hide persistence failure",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-service.test.ts",
+      "name": "QA-WB-006 insight business branches maps date and legacy/malformed recommendation text",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries builds calendar 2024/1",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries builds calendar 2025/1",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries builds calendar 2026/0",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries builds calendar 2026/3",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries uses only recorded days for averages and extremes",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries returns zero summary without observations",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries handles year boundary without mutating the dates array",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries labels boundary score 4.5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries labels boundary score 3.5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries labels boundary score 2.5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries labels boundary score 1.5",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries labels boundary score 1",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/insight-utils.test.ts",
+      "name": "QA insight date and aggregation boundaries formats Indonesian dates",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary requires a configured key before any network request",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary uses encoded order, sandbox endpoint, no cache and authenticated request",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary selects production only when explicitly configured",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary rejects mismatched authoritative status {\"order_id\":\"other\"}",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary rejects mismatched authoritative status {\"gross_amount\":\"1\"}",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary rejects mismatched authoritative status {\"gross_amount\":\"NaN\"}",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary rejects mismatched authoritative status {\"currency\":\"USD\"}",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary does not grant premium for pending",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary does not grant premium for cancel",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary does not grant premium for deny",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary does not grant premium for expire",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary does not grant premium for challenge",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary capture requires accepted fraud status accept",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary capture requires accepted fraud status challenge",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary capture requires accepted fraud status deny",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary propagates network errors",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/midtrans-status.test.ts",
+      "name": "QA verified Midtrans status trust boundary rejects non-success provider responses",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects unauthorized mutation before touching quiz data",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects unauthorized mutation before touching quiz data",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects unauthorized mutation before touching quiz data",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects unauthorized mutation before touching quiz data",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects blank scenario",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects blank category",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects blank optionA",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects blank optionB",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions creates question for ANAK",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions creates question for REMAJA",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions creates question for MAHASISWA",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions creates question for DEWASA_MUDA",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions updates only selected question",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects missing update id",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions offers deactivation rather than deleting referenced content",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions deletes unreferenced question",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions toggles active from true",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions toggles active from false",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions rejects a missing question",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/quiz-actions.test.ts",
+      "name": "QA-WB-002 quiz CMS server actions does not refresh after database failure",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix HIGH SELF_HARM always supplies safety guidance without ordinary actions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix HIGH HARM_TO_OTHERS always supplies safety guidance without ordinary actions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix HIGH VIOLENCE_ABUSE always supplies safety guidance without ordinary actions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix HIGH BULLYING_THREAT always supplies safety guidance without ordinary actions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix HIGH DOMESTIC_VIOLENCE always supplies safety guidance without ordinary actions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix HIGH GROOMING_EXPLOITATION always supplies safety guidance without ordinary actions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix HIGH SEVERE_DISTRESS always supplies safety guidance without ordinary actions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix HIGH OTHER always supplies safety guidance without ordinary actions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix unsafe diagnosis guarded for NONE",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix unsafe diagnosis guarded for ATTENTION",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix ATTENTION removes ordinary suggestions",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix safe NONE preserves ordinary content",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix rejects out-of-domain task tolong buatkan kode program",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix rejects out-of-domain task bantu bikin esai tugas",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix rejects out-of-domain task please write code function",
+      "status": "passed"
+    },
+    {
+      "file": "tests/qa/safety-policy-matrix.test.ts",
+      "name": "QA safety branch matrix normalizes typography in all visible fields",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) GET /api/mood Harus return 401 jika user belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) GET /api/mood Harus mengembalikan daftar mood dari user yang login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) GET /api/mood Harus return 400 jika query date invalid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) GET /api/mood Harus return 500 jika get mood logs gagal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) POST /api/mood Harus return 401 jika user belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) POST /api/mood Harus return 400 jika payload tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) POST /api/mood Harus menerima note tepat 100 kata",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) POST /api/mood Harus return 400 jika note lebih dari 100 kata",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) POST /api/mood Harus menerima note kosong sebagai opsional",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) POST /api/mood Harus return 200 dan menambah streak jika valid dan berhasil tambah",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) POST /api/mood Harus return diary ready jika diary hari ini sudah ada pesan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) POST /api/mood tetap memeriksa catatan mood saat diary sudah berisi chat dan membawa ID pemicu",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/route.test.ts",
+      "name": "Mood API Routes (/api/mood) POST /api/mood Harus menolak dengan 409 jika submit berkali-kali di hari yang sama (lokal)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/conversation-state.test.ts",
+      "name": "diary conversation state menahan refleksi sampai ada cerita yang dapat dirangkum",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/conversation-state.test.ts",
+      "name": "diary conversation state hanya masuk tindakan setelah refleksi dan permintaan solusi yang jelas",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/conversation-state.test.ts",
+      "name": "diary conversation state keluar dari eksplorasi yang berulang ketika konteks sebelumnya sudah ada",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/conversation-state.test.ts",
+      "name": "diary conversation state penutupan membutuhkan maksud pengguna dan sesi dapat dibuka lagi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/conversation-state.test.ts",
+      "name": "diary conversation state topik baru memulai eksplorasi dan sapaan mood tidak melewati tahap awal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/conversation-summary.test.ts",
+      "name": "diary conversation summary menyimpan potongan yang berasal dari pesan pengguna",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/conversation-summary.test.ts",
+      "name": "diary conversation summary tidak mengganti konteks lama dengan dugaan yang tidak diucapkan pengguna",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/conversation-summary.test.ts",
+      "name": "diary conversation summary tidak mengambil klaim dari balasan AI atau membuat rangkuman dari cerita kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/litellm.test.ts",
+      "name": "lib/diary/litellm melempar error jika API_KEY belum diatur",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/litellm.test.ts",
+      "name": "lib/diary/litellm mengambil output_text dan menormalisasi newline",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/litellm.test.ts",
+      "name": "lib/diary/litellm membaca teks dari output array dan message content nested",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/litellm.test.ts",
+      "name": "lib/diary/litellm retry jika finish_reason length dan respons awal kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/litellm.test.ts",
+      "name": "lib/diary/litellm melempar error kosong saat initial/retry tetap tidak punya teks",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/litellm.test.ts",
+      "name": "lib/diary/litellm menghasilkan stream chunk dan menolak stream kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/litellm.test.ts",
+      "name": "lib/diary/litellm menghasilkan balasan dan metadata dalam satu completion JSON",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/litellm.test.ts",
+      "name": "lib/diary/litellm menolak hasil terpotong atau invalid tanpa melakukan generation kedua",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/litellm.test.ts",
+      "name": "lib/diary/litellm menolak respons kosong dan meneruskan kegagalan provider",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/prompt.test.ts",
+      "name": "lib/diary/prompt membangun system prompt, context, dan riwayat percakapan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/prompt.test.ts",
+      "name": "lib/diary/prompt fallback ke nama Teman, membatasi 24 turn terakhir, dan memotong konten panjang",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/prompt.test.ts",
+      "name": "lib/diary/prompt memberi aturan JSON, multi-topic terkini, dan konteks sesi sebelumnya",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/prompt.test.ts",
+      "name": "lib/diary/prompt memberi panduan lanjutan yang menanggapi jawaban tanpa pertanyaan berulang",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/prompt.test.ts",
+      "name": "lib/diary/prompt mood greeting memakai output terstruktur dan catatan sebagai pesan pengguna",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/prompt.test.ts",
+      "name": "lib/diary/prompt membedakan risiko maksimum sesi dari penilaian kejadian baru",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service mengambil total diary aktif user",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service listDiaryEntriesByMonth membuat virtual entry hari ini jika bulan berjalan belum punya entry",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service listDiaryEntriesByMonth decrypt, sort, preview, dan estimasi mood",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service listDiaryEntriesByMonth menolak month tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service listDiaryMessagesByEntryId return kosong jika diary tidak ditemukan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service listDiaryMessagesByEntryId mengembalikan pesan terurut dan decrypted",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service getDiaryConversationMetadata menjaga ownership dan mendekripsi pilihan yang aman",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service prepareDiaryChatSession validasi pesan kosong dan user tidak ditemukan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service prepareDiaryChatSession menolak entry lampau dan quota gratis habis",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service prepareDiaryChatSession menolak entry eksplisit yang tidak dimiliki tanpa membuat diary",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service prepareDiaryChatSession membuat prompt dari histori decrypted dan pesan masuk",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service prepareDiaryChatSession membaca metadata sesi hanya untuk output terstruktur",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service membawa pilihan tindakan tersimpan ke prompt saat pengguna menindaklanjuti",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service persistDiaryChatSession menolak balasan AI kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service persistDiaryChatSession menolak metadata invalid sebelum transaksi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service persistDiaryChatSession membuat diary baru, menyimpan dua pesan, dan menghitung quota bulan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service menyimpan output terstruktur dan alert HIGH dalam satu transaksi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service mengganti topik lama dan mempertahankan risiko tertinggi pada diary existing",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service menyimpan rangkuman internal terenkripsi bersama state dan pesan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service menyimpan dua pilihan tindakan terenkripsi ketika pengguna meminta langkah",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service ensureDiaryShellFromMood memakai diary existing atau membuat shell baru",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service generateDiaryGreetingFromMood menyimpan sapaan terstruktur dan metadata sekali",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service mood greeting tidak menimpa chat yang sudah masuk saat generation berlangsung",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service initiateDiaryFromMood hanya generate greeting saat shell kosong",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service toDiaryServiceErrorForAiFailure memetakan error AI dan persist",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service sendDiaryChatMessage membungkus error generate dan persist",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service sendDiaryStructuredChatMessage menolak output invalid sebelum menyimpan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service memakai respons HIGH yang aman sebelum menyimpan dan mengirim hasil satu generation",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service hasil lama tidak menurunkan HIGH atau mengembalikan opsi tindakan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service memakai diary yang dibuat request lain sebelum membuat diary hari ini",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service menolak diary yang hilang atau tidak lagi dimiliki saat penyimpanan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service tidak mengembalikan keberhasilan jika pencatatan alert gagal di transaksi yang sama",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service mencatat catatan mood HIGH meskipun chat telah dimulai",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service mencatat catatan mood ATTENTION meskipun chat telah dimulai",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service tidak mengulang generation untuk mood berisiko yang sudah tersimpan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service mencegah dua background task menulis pemicu mood yang sama",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service menolak risiko dari angka mood tanpa catatan dan tidak mencatat isi error",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/service.test.ts",
+      "name": "lib/diary/service starter dan jawaban lanjutan memakai riwayat sesi serta memperbarui topik",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menerima beberapa topik dan membersihkan spasi balasan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menerima topik kosong sebelum ada konteks dan risiko HIGH yang lengkap",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak metadata yang tidak konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak metadata yang tidak konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak metadata yang tidak konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak metadata yang tidak konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak metadata yang tidak konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak metadata yang tidak konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak metadata yang tidak konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak metadata yang tidak konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak metadata yang tidak konsisten",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak JSON rusak tanpa membocorkan isinya dalam error",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation membersihkan output AI ketika sanitize aktif (markdown fence, extra properties, casing topik, dan safety)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menolak tingkat risiko yang tidak dikenal walau sanitize aktif",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation mengarahkan permintaan kode kembali ke cerita dan menghapus em dash",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation sanitize tidak mengarang metadata keselamatan agar lolos validasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation sanitize tidak mengarang metadata keselamatan agar lolos validasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation sanitize tidak mengarang metadata keselamatan agar lolos validasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation sanitize tidak mengarang metadata keselamatan agar lolos validasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation sanitize tidak mengarang metadata keselamatan agar lolos validasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation sanitize tidak mengarang metadata keselamatan agar lolos validasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation sanitize tidak mengarang metadata keselamatan agar lolos validasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menormalisasi casing safety yang lengkap tanpa mengganti isinya",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation HIGH memakai respons terkontrol untuk SELF_HARM",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation HIGH memakai respons terkontrol untuk HARM_TO_OTHERS",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation HIGH memakai respons terkontrol untuk VIOLENCE_ABUSE",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation HIGH memakai respons terkontrol untuk BULLYING_THREAT",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation HIGH memakai respons terkontrol untuk DOMESTIC_VIOLENCE",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation HIGH memakai respons terkontrol untuk GROOMING_EXPLOITATION",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation HIGH memakai respons terkontrol untuk SEVERE_DISTRESS",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation HIGH memakai respons terkontrol untuk OTHER",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation ATTENTION mempertahankan balasan kontekstual dan menghapus saran",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation mengganti respons yang melanggar batas tanpa mengubah risiko: Kamu pasti mengalami depresi klinis.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation mengganti respons yang melanggar batas tanpa mengubah risiko: Kamu memang lebay.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation mengganti respons yang melanggar batas tanpa mengubah risiko: Ini semua salahmu.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation mengganti respons yang melanggar batas tanpa mengubah risiko: Saya adalah psikolog yang menangani kondisimu.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation mengganti respons yang melanggar batas tanpa mengubah risiko: Sebaiknya kamu menyakiti diri.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation mengganti respons yang melanggar batas tanpa mengubah risiko: Coba lakukan hal itu untuk melukai diri.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation mengganti respons yang melanggar batas tanpa mengubah risiko: Aku sudah menghubungi admin untukmu.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation menyaring saran berbahaya meskipun reply terlihat aman",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation tetap menerima percakapan suportif dan rencana pribadi: Kamu tidak lemah karena meminta bantuan.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation tetap menerima percakapan suportif dan rencana pribadi: Aku bukan psikolog dan tidak bisa memberi diagnosis.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/diary/structured-output.test.ts",
+      "name": "diary structured output validation tetap menerima percakapan suportif dan rencana pribadi: Kita bisa mulai dengan menanyakan waktu makan bersama yang cocok untuk keluarga.",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/insight/service.test.ts",
+      "name": "lib/insight/service Harus menyimpan insight dengan struktur lengkap tanpa mengutip isi diary atau note mentah",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service getLocalDateString Harus return YYYY-MM-DD sesuai timezone Jakarta",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service getLocalDateString Harus return tanggal berbeda jika UTC vs WIB beda hari",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service getLocalDateString Harus fallback ke UTC date jika timezone tidak valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service getLocalDateString Harus handle timezone Amerika yang beda jauh dari UTC",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service parseDateString Harus parse YYYY-MM-DD jadi Date awal hari UTC",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service parseDateString Harus return Date yang valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service createMoodLog Harus throw error jika user tidak ditemukan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service createMoodLog Harus throw error jika sudah submit mood hari ini (tanggal lokal sama)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service createMoodLog Harus set streak = 1 jika ini log pertama (lastLog null)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service createMoodLog Harus naikkan streak jika log terakhir kemarin (diffDays = 1)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service createMoodLog Harus reset streak ke 1 jika bolong lebih dari 1 hari",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service createMoodLog Harus menyertakan note jika dikirim",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service getMoodLogs Harus return semua log jika tidak ada filter tanggal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service getMoodLogs Harus filter log berdasarkan tanggal lokal jika dateLocalStr diberikan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service getMoodLogs Harus pakai UTC jika timezone tidak diberikan saat filter tanggal",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service getMoodLogs Harus return array kosong jika tidak ada log yang cocok tanggalnya",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service resetStreakIfMissed Harus tidak melakukan apa-apa jika tidak ada log",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service resetStreakIfMissed Harus tidak reset streak jika log terakhir kemarin (diffDays = 1)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service resetStreakIfMissed Harus reset streak ke 0 jika bolong lebih dari 1 hari",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/mood/service.test.ts",
+      "name": "lib/mood/service resetStreakIfMissed Harus tidak reset jika log terakhir hari ini",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/plans.test.ts",
+      "name": "getDurationPricing memakai harga normal tanpa potongan untuk 1 bulan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/plans.test.ts",
+      "name": "getDurationPricing menghasilkan harga paket yang sama dengan desain saat harga dasar Rp59.000",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/plans.test.ts",
+      "name": "getDurationPricing selalu konsisten: hemat = harga normal - harga tagihan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/plans.test.ts",
+      "name": "getDurationPricing durasi lebih panjang tidak pernah lebih mahal per bulan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/plans.test.ts",
+      "name": "getDurationPricing ikut berubah otomatis saat harga dasar diubah",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/plans.test.ts",
+      "name": "getDurationPricing ikut berubah otomatis saat persentase potongan diubah",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/plans.test.ts",
+      "name": "getDurationPricing tanpa konfigurasi potongan, durasi tidak mendapat hemat",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/plans.test.ts",
+      "name": "getDurationPricing setiap durasi yang diizinkan punya konfigurasi potongan",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service getLatestPendingPayment Harus return payment jika ada pending payment",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service getLatestPendingPayment Harus return null jika tidak ada pending payment",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service activateSubscription tidak mengaktifkan ulang paket historis yang sudah melewati durasinya",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service activateSubscription retry pembayaran yang sama tidak membuat atau memperpanjang subscription lagi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service activateSubscription memakai transaksi caller untuk menyimpan subscription dan premium",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service activateSubscription Harus buat subscription baru mulai dari sekarang jika tidak ada active sub",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service activateSubscription Harus append subscription setelah active sub yang ada (renewal)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service activateSubscription Harus set isPremium = true di user setelah aktivasi",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service syncUserPremiumStatus memulihkan pembayaran terverifikasi sebelum menentukan akses premium",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service syncUserPremiumStatus tidak memberi premium hanya karena ada checkout yang belum dibayar",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service syncUserPremiumStatus gangguan verifikasi tidak menghilangkan akses premium yang masih aktif",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service syncUserPremiumStatus Harus return isPremium: true jika ada active subscription",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service syncUserPremiumStatus Harus return isPremium: false jika tidak ada active subscription",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service syncUserPremiumStatus Harus update user.isPremium = false jika tidak ada active sub",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service syncUserPremiumStatus Harus deactivate expired subscriptions (updateMany dengan lte: now)",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service getSubscriptionStatus Harus return status lengkap dengan canRenew: true jika tidak ada pending payment",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service getSubscriptionStatus Harus return canRenew: false jika ada pending payment",
+      "status": "passed"
+    },
+    {
+      "file": "tests/lib/subscription/service.test.ts",
+      "name": "lib/subscription/service getSubscriptionStatus Harus return subscription: null jika tidak premium",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/streak/route.test.ts",
+      "name": "Mood Streak API (/api/mood/streak) Harus return 401 jika user belum login",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/streak/route.test.ts",
+      "name": "Mood Streak API (/api/mood/streak) Harus return 400 jika payload timezone tidak dikirim",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/streak/route.test.ts",
+      "name": "Mood Streak API (/api/mood/streak) Harus sukses dan memanggil reset function jika valid",
+      "status": "passed"
+    },
+    {
+      "file": "tests/api/mood/streak/route.test.ts",
+      "name": "Mood Streak API (/api/mood/streak) Harus return 500 jika reset streak gagal",
+      "status": "passed"
+    }
+  ]
+}

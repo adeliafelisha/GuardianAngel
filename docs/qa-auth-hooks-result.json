@@ -1,0 +1,289 @@
+{
+  "numTotalTestSuites": 4,
+  "numPassedTestSuites": 4,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 24,
+  "numPassedTests": 24,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1795518186061,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks normalizes configured origin",
+          "status": "passed",
+          "title": "normalizes configured origin",
+          "duration": 2964.1565,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks uses non-local public origin on Vercel",
+          "status": "passed",
+          "title": "uses non-local public origin on Vercel",
+          "duration": 7.46730000000025,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks falls back to production deployment origin when Vercel app URL is local",
+          "status": "passed",
+          "title": "falls back to production deployment origin when Vercel app URL is local",
+          "duration": 6.664200000000164,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks rejects inactive account before session creation",
+          "status": "passed",
+          "title": "rejects inactive account before session creation",
+          "duration": 24.34310000000005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks preserves active session payload",
+          "status": "passed",
+          "title": "preserves active session payload",
+          "duration": 5.771899999999732,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks does not query status when incoming session has no user ID",
+          "status": "passed",
+          "title": "does not query status when incoming session has no user ID",
+          "duration": 4.42200000000048,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks sends reset email with app token URL",
+          "status": "passed",
+          "title": "sends reset email with app token URL",
+          "duration": 12.474500000000262,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks uses fallback reset page for malformed provider URL",
+          "status": "passed",
+          "title": "uses fallback reset page for malformed provider URL",
+          "duration": 3.6149999999997817,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks propagates reset delivery failure",
+          "status": "passed",
+          "title": "propagates reset delivery failure",
+          "duration": 5.0679999999993015,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks includes exact verification URL in mail",
+          "status": "passed",
+          "title": "includes exact verification URL in mail",
+          "duration": 4.024399999999332,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks cleans up registration when verification mail fails",
+          "status": "passed",
+          "title": "cleans up registration when verification mail fails",
+          "duration": 9.177899999999681,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks does not synchronize picture for credential creation",
+          "status": "passed",
+          "title": "does not synchronize picture for credential creation",
+          "duration": 3.4890999999997803,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks keeps existing image rather than overwriting it",
+          "status": "passed",
+          "title": "keeps existing image rather than overwriting it",
+          "duration": 6.559500000000298,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks copies Google picture from ID-token payload on linked account creation",
+          "status": "passed",
+          "title": "copies Google picture from ID-token payload on linked account creation",
+          "duration": 5.095099999999547,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks ignores missing/malformed ID token null",
+          "status": "passed",
+          "title": "ignores missing/malformed ID token null",
+          "duration": 2.477700000000368,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks ignores missing/malformed ID token invalid",
+          "status": "passed",
+          "title": "ignores missing/malformed ID token invalid",
+          "duration": 2.316899999999805,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks ignores missing/malformed ID token header.%%%bad.signature",
+          "status": "passed",
+          "title": "ignores missing/malformed ID token header.%%%bad.signature",
+          "duration": 2.1754000000000815,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks reads credential/Google state from actual account rows",
+          "status": "passed",
+          "title": "reads credential/Google state from actual account rows",
+          "duration": 2.6320999999998094,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518188080,
+      "endTime": 1795518191153.632,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/auth-hooks.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries rejects missing SMTP_HOST before creating transport",
+          "status": "passed",
+          "title": "rejects missing SMTP_HOST before creating transport",
+          "duration": 14.553499999999985,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries rejects missing SMTP_USER before creating transport",
+          "status": "passed",
+          "title": "rejects missing SMTP_USER before creating transport",
+          "duration": 3.0812000000000808,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries rejects missing SMTP_PASS before creating transport",
+          "status": "passed",
+          "title": "rejects missing SMTP_PASS before creating transport",
+          "duration": 2.8414999999999964,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries rejects invalid port",
+          "status": "passed",
+          "title": "rejects invalid port",
+          "duration": 2.1834000000001197,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries forwards HTML and attachments with configured security",
+          "status": "passed",
+          "title": "forwards HTML and attachments with configured security",
+          "duration": 12.17450000000008,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries propagates delivery failure",
+          "status": "passed",
+          "title": "propagates delivery failure",
+          "duration": 2.255200000000059,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518188044,
+      "endTime": 1795518188081.2551,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/email-transport.test.ts"
+    }
+  ]
+}

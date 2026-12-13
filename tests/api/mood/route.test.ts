@@ -57,7 +57,16 @@ type MockUser = Awaited<ReturnType<typeof prisma.user.findUnique>>;
 describe("Mood API Routes (/api/mood)", () => {
   beforeEach(() => {
     vi.clearAllMocks();
+    mockTransaction.mockImplementation(async (callback) =>
+      (callback as (tx: typeof prisma) => Promise<unknown>)(prisma),
+    );
     vi.mocked(prisma.$queryRaw).mockResolvedValue([]);
+    vi.mocked(prisma.moodLog.create).mockImplementation(
+      ({ data }) => Promise.resolve({ id: "m1", ...data }) as never,
+    );
+    vi.mocked(prisma.user.update).mockImplementation(
+      ({ data }) => Promise.resolve({ id: "user1", ...data }) as never,
+    );
     mockDiaryCreate.mockResolvedValue({ id: "d1" } as never);
   });
 
@@ -143,14 +152,6 @@ describe("Mood API Routes (/api/mood)", () => {
       mockFindUnique.mockResolvedValue({
         currentStreak: 1,
       } as unknown as MockUser);
-      mockTransaction.mockImplementation((input) =>
-        typeof input === "function"
-          ? input(prisma)
-          : Promise.resolve([
-              { id: "m-note-100", moodScore: 4 },
-              { id: "user1", currentStreak: 2 },
-            ]),
-      );
       mockDiaryFindFirst.mockResolvedValue(null);
 
       const note = Array.from(
@@ -197,14 +198,6 @@ describe("Mood API Routes (/api/mood)", () => {
       mockFindUnique.mockResolvedValue({
         currentStreak: 1,
       } as unknown as MockUser);
-      mockTransaction.mockImplementation((input) =>
-        typeof input === "function"
-          ? input(prisma)
-          : Promise.resolve([
-              { id: "m-empty-note", moodScore: 3 },
-              { id: "user1", currentStreak: 2 },
-            ]),
-      );
       mockDiaryFindFirst.mockResolvedValue(null);
 
       const req = new Request("http://localhost/api/mood", {
@@ -223,19 +216,13 @@ describe("Mood API Routes (/api/mood)", () => {
     it("Harus return 200 dan menambah streak jika valid dan berhasil tambah", async () => {
       mockGetAuthenticatedUserIdFromRequest.mockResolvedValue("user1");
 
-      // Mock service db behaviors
-      mockFindFirst.mockResolvedValue(null);
+      // A previous-day log is needed to increment, not reset, the streak.
+      mockFindFirst.mockResolvedValue({
+        createdAt: new Date(Date.now() - 24 * 60 * 60 * 1000),
+      } as MockMoodLog);
       mockFindUnique.mockResolvedValue({
         currentStreak: 3,
       } as unknown as MockUser);
-      mockTransaction.mockImplementation((input) =>
-        typeof input === "function"
-          ? input(prisma)
-          : Promise.resolve([
-              { id: "m1", moodScore: 5 },
-              { id: "user1", currentStreak: 4 },
-            ]),
-      );
       mockDiaryFindFirst.mockResolvedValue(null);
 
       const req = new Request("http://localhost/api/mood", {
@@ -259,14 +246,6 @@ describe("Mood API Routes (/api/mood)", () => {
       mockFindUnique.mockResolvedValue({
         currentStreak: 2,
       } as unknown as MockUser);
-      mockTransaction.mockImplementation((input) =>
-        typeof input === "function"
-          ? input(prisma)
-          : Promise.resolve([
-              { id: "m2", moodScore: 4 },
-              { id: "user1", currentStreak: 3 },
-            ]),
-      );
       mockDiaryFindFirst.mockResolvedValue({
         id: "existing-diary",
         messages: [{ id: "msg-1" }],
@@ -290,19 +269,14 @@ describe("Mood API Routes (/api/mood)", () => {
     });
 
     it("tetap memeriksa catatan mood saat diary sudah berisi chat dan membawa ID pemicu", async () => {
+      vi.mocked(prisma.moodLog.create).mockImplementation(
+        ({ data }) => Promise.resolve({ id: "m-safety", ...data }) as never,
+      );
       mockGetAuthenticatedUserIdFromRequest.mockResolvedValue("user1");
       mockFindFirst.mockResolvedValue(null);
       mockFindUnique.mockResolvedValue({
         currentStreak: 2,
       } as unknown as MockUser);
-      mockTransaction.mockImplementation((input) =>
-        typeof input === "function"
-          ? input(prisma)
-          : Promise.resolve([
-              { id: "m-safety", moodScore: 1 },
-              { id: "user1", currentStreak: 3 },
-            ]),
-      );
       mockDiaryFindFirst.mockResolvedValue({
         id: "existing-diary",
         messages: [{ id: "msg-1" }],

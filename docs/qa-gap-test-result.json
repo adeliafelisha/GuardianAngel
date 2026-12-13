@@ -1,0 +1,2450 @@
+{
+  "numTotalTestSuites": 28,
+  "numPassedTestSuites": 28,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 222,
+  "numPassedTests": 222,
+  "numFailedTests": 0,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "snapshot": {
+    "added": 0,
+    "failure": false,
+    "filesAdded": 0,
+    "filesRemoved": 0,
+    "filesRemovedList": [],
+    "filesUnmatched": 0,
+    "filesUpdated": 0,
+    "matched": 0,
+    "total": 0,
+    "unchecked": 0,
+    "uncheckedKeysByFile": [],
+    "unmatched": 0,
+    "updated": 0,
+    "didUpdate": false
+  },
+  "startTime": 1795518648081,
+  "success": true,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects create before database access when admin check fails",
+          "status": "passed",
+          "title": "rejects create before database access when admin check fails",
+          "duration": 16.776599999999917,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects update before database access when admin check fails",
+          "status": "passed",
+          "title": "rejects update before database access when admin check fails",
+          "duration": 3.1440000000000055,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects delete before database access when admin check fails",
+          "status": "passed",
+          "title": "rejects delete before database access when admin check fails",
+          "duration": 2.9669000000001233,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects status before database access when admin check fails",
+          "status": "passed",
+          "title": "rejects status before database access when admin check fails",
+          "duration": 4.145099999999957,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects premium before database access when admin check fails",
+          "status": "passed",
+          "title": "rejects premium before database access when admin check fails",
+          "duration": 3.5833000000000084,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects invalid create {\"name\":\"\",\"email\":\"qa@example.invalid\"}",
+          "status": "passed",
+          "title": "rejects invalid create {\"name\":\"\",\"email\":\"qa@example.invalid\"}",
+          "duration": 11.338600000000042,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects invalid create {\"name\":\"QA\",\"email\":\"invalid\"}",
+          "status": "passed",
+          "title": "rejects invalid create {\"name\":\"QA\",\"email\":\"invalid\"}",
+          "duration": 2.1423999999999523,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects invalid create {\"name\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"email\":\"qa@example.invalid\"}",
+          "status": "passed",
+          "title": "rejects invalid create {\"name\":\"xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx\",\"email\":\"qa@example.invalid\"}",
+          "duration": 2.169399999999996,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts normalizes identity and creates a basic user without entitlement",
+          "status": "passed",
+          "title": "normalizes identity and creates a basic user without entitlement",
+          "duration": 12.18529999999987,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts does not write a duplicate email",
+          "status": "passed",
+          "title": "does not write a duplicate email",
+          "duration": 2.427900000000136,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts creates linked payment and subscription for an admin premium grant",
+          "status": "passed",
+          "title": "creates linked payment and subscription for an admin premium grant",
+          "duration": 8.443299999999908,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts updates without duplicate entitlement when premium remains false",
+          "status": "passed",
+          "title": "updates without duplicate entitlement when premium remains false",
+          "duration": 6.308300000000145,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts updates without duplicate entitlement when premium remains true",
+          "status": "passed",
+          "title": "updates without duplicate entitlement when premium remains true",
+          "duration": 1.5418999999999414,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts grants premium during update",
+          "status": "passed",
+          "title": "grants premium during update",
+          "duration": 2.7868000000000848,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts revokes entitlement and sessions when updating to inactive basic",
+          "status": "passed",
+          "title": "revokes entitlement and sessions when updating to inactive basic",
+          "duration": 3.3740000000000236,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects invalid update name",
+          "status": "passed",
+          "title": "rejects invalid update name",
+          "duration": 2.3152000000000044,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects invalid update name",
+          "status": "passed",
+          "title": "rejects invalid update name",
+          "duration": 2.4945000000000164,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects missing mutation target",
+          "status": "passed",
+          "title": "rejects missing mutation target",
+          "duration": 1.7996999999998025,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects missing mutation target",
+          "status": "passed",
+          "title": "rejects missing mutation target",
+          "duration": 1.5425000000000182,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts rejects missing mutation target",
+          "status": "passed",
+          "title": "rejects missing mutation target",
+          "duration": 1.3170999999999822,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts prevents self deletion",
+          "status": "passed",
+          "title": "prevents self deletion",
+          "duration": 1.2981999999999516,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts deletes the selected user and refreshes admin pages",
+          "status": "passed",
+          "title": "deletes the selected user and refreshes admin pages",
+          "duration": 1.6551999999999225,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts toggles Aktif and invalidates sessions only on deactivation",
+          "status": "passed",
+          "title": "toggles Aktif and invalidates sessions only on deactivation",
+          "duration": 4.865499999999884,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts toggles Nonaktif and invalidates sessions only on deactivation",
+          "status": "passed",
+          "title": "toggles Nonaktif and invalidates sessions only on deactivation",
+          "duration": 1.6825999999998658,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts toggles premium from false with matching subscription effect",
+          "status": "passed",
+          "title": "toggles premium from false with matching subscription effect",
+          "duration": 2.2584999999999127,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts toggles premium from true with matching subscription effect",
+          "status": "passed",
+          "title": "toggles premium from true with matching subscription effect",
+          "duration": 1.7783999999999196,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-001 admin mutation contracts"],
+          "fullName": "QA-WB-001 admin mutation contracts does not report success or refresh caches when transaction rejects",
+          "status": "passed",
+          "title": "does not report success or refresh caches when transaction rejects",
+          "duration": 2.3102000000001226,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518668127,
+      "endTime": 1795518668237.3103,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/admin-actions.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA admin access uses current database role"],
+          "fullName": "QA admin access uses current database role rejects missing session before querying a user",
+          "status": "passed",
+          "title": "rejects missing session before querying a user",
+          "duration": 74.02430000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA admin access uses current database role"],
+          "fullName": "QA admin access uses current database role rejects missing or demoted admin despite cached session role",
+          "status": "passed",
+          "title": "rejects missing or demoted admin despite cached session role",
+          "duration": 1.509499999999889,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA admin access uses current database role"],
+          "fullName": "QA admin access uses current database role rejects missing or demoted admin despite cached session role",
+          "status": "passed",
+          "title": "rejects missing or demoted admin despite cached session role",
+          "duration": 1.3123000000000502,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA admin access uses current database role"],
+          "fullName": "QA admin access uses current database role accepts only current admin and forwards request headers",
+          "status": "passed",
+          "title": "accepts only current admin and forwards request headers",
+          "duration": 12.576999999999998,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA admin access uses current database role"],
+          "fullName": "QA admin access uses current database role redirects unauthenticated server components to login",
+          "status": "passed",
+          "title": "redirects unauthenticated server components to login",
+          "duration": 3.555699999999888,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA admin access uses current database role"],
+          "fullName": "QA admin access uses current database role redirects a user away from admin pages",
+          "status": "passed",
+          "title": "redirects a user away from admin pages",
+          "duration": 2.192800000000034,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA admin access uses current database role"],
+          "fullName": "QA admin access uses current database role propagates infrastructure failure rather than treating it as an allowed admin",
+          "status": "passed",
+          "title": "propagates infrastructure failure rather than treating it as an allowed admin",
+          "duration": 2.885099999999966,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518666110,
+      "endTime": 1795518666208.885,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/admin-guard.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks normalizes configured origin",
+          "status": "passed",
+          "title": "normalizes configured origin",
+          "duration": 3570.3124999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks uses non-local public origin on Vercel",
+          "status": "passed",
+          "title": "uses non-local public origin on Vercel",
+          "duration": 17.43249999999989,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks falls back to production deployment origin when Vercel app URL is local",
+          "status": "passed",
+          "title": "falls back to production deployment origin when Vercel app URL is local",
+          "duration": 12.334399999999732,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks rejects inactive account before session creation",
+          "status": "passed",
+          "title": "rejects inactive account before session creation",
+          "duration": 58.3122000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks preserves active session payload",
+          "status": "passed",
+          "title": "preserves active session payload",
+          "duration": 7.636999999999716,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks does not query status when incoming session has no user ID",
+          "status": "passed",
+          "title": "does not query status when incoming session has no user ID",
+          "duration": 10.215100000000348,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks sends reset email with app token URL",
+          "status": "passed",
+          "title": "sends reset email with app token URL",
+          "duration": 15.360999999999876,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks uses fallback reset page for malformed provider URL",
+          "status": "passed",
+          "title": "uses fallback reset page for malformed provider URL",
+          "duration": 6.600199999999859,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks propagates reset delivery failure",
+          "status": "passed",
+          "title": "propagates reset delivery failure",
+          "duration": 17.89090000000033,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks includes exact verification URL in mail",
+          "status": "passed",
+          "title": "includes exact verification URL in mail",
+          "duration": 3.4760999999998603,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks cleans up registration when verification mail fails",
+          "status": "passed",
+          "title": "cleans up registration when verification mail fails",
+          "duration": 10.67700000000059,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks does not synchronize picture for credential creation",
+          "status": "passed",
+          "title": "does not synchronize picture for credential creation",
+          "duration": 7.907500000000255,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks keeps existing image rather than overwriting it",
+          "status": "passed",
+          "title": "keeps existing image rather than overwriting it",
+          "duration": 4.336600000000544,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks copies Google picture from ID-token payload on linked account creation",
+          "status": "passed",
+          "title": "copies Google picture from ID-token payload on linked account creation",
+          "duration": 6.788900000000467,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks ignores missing/malformed ID token null",
+          "status": "passed",
+          "title": "ignores missing/malformed ID token null",
+          "duration": 5.758900000000722,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks ignores missing/malformed ID token invalid",
+          "status": "passed",
+          "title": "ignores missing/malformed ID token invalid",
+          "duration": 28.29410000000007,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks ignores missing/malformed ID token header.%%%bad.signature",
+          "status": "passed",
+          "title": "ignores missing/malformed ID token header.%%%bad.signature",
+          "duration": 4.370900000000802,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA auth production configuration hooks"],
+          "fullName": "QA auth production configuration hooks reads credential/Google state from actual account rows",
+          "status": "passed",
+          "title": "reads credential/Google state from actual account rows",
+          "duration": 4.650800000000345,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518651320,
+      "endTime": 1795518655113.651,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/auth-hooks.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "fullName": "QA ONNX rejects missing-file",
+          "status": "passed",
+          "title": "QA ONNX rejects missing-file",
+          "duration": 518.9159999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "QA ONNX rejects session-failure",
+          "status": "passed",
+          "title": "QA ONNX rejects session-failure",
+          "duration": 602.9750999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "QA ONNX rejects bad-contract",
+          "status": "passed",
+          "title": "QA ONNX rejects bad-contract",
+          "duration": 512.4569000000001,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "QA ONNX rejects missing-output",
+          "status": "passed",
+          "title": "QA ONNX rejects missing-output",
+          "duration": 461.94630000000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "QA ONNX rejects negative-label",
+          "status": "passed",
+          "title": "QA ONNX rejects negative-label",
+          "duration": 829.2461999999996,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "QA ONNX rejects fraction-label",
+          "status": "passed",
+          "title": "QA ONNX rejects fraction-label",
+          "duration": 810.6270000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "QA ONNX rejects unknown-label",
+          "status": "passed",
+          "title": "QA ONNX rejects unknown-label",
+          "duration": 793.5923999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [],
+          "fullName": "QA ONNX rejects empty-probabilities",
+          "status": "passed",
+          "title": "QA ONNX rejects empty-probabilities",
+          "duration": 657.6732999999995,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518675550,
+      "endTime": 1795518680740.6733,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/baseline-negative.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [],
+          "fullName": "QA-WB-004 loads the real ONNX model through production inference and reuses it",
+          "status": "passed",
+          "title": "QA-WB-004 loads the real ONNX model through production inference and reuses it",
+          "duration": 1877.8935,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518656921,
+      "endTime": 1795518658798.8936,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/baseline-runtime.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook does not request authenticated status without user",
+          "status": "passed",
+          "title": "does not request authenticated status without user",
+          "duration": 38.9406999999992,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook synchronizes status and opens a loaded quiz",
+          "status": "passed",
+          "title": "synchronizes status and opens a loaded quiz",
+          "duration": 23.087400000000343,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook does not fetch a question after free quota reached",
+          "status": "passed",
+          "title": "does not fetch a question after free quota reached",
+          "duration": 68.39159999999902,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook distinguishes exhausted pool from quota",
+          "status": "passed",
+          "title": "distinguishes exhausted pool from quota",
+          "duration": 5.326500000001033,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook exposes load failure and clears it on retry",
+          "status": "passed",
+          "title": "exposes load failure and clears it on retry",
+          "duration": 7.146600000000035,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook returns false when answer is not saved",
+          "status": "passed",
+          "title": "returns false when answer is not saved",
+          "duration": 4.562200000000303,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook updates quota from persisted answer",
+          "status": "passed",
+          "title": "updates quota from persisted answer",
+          "duration": 2.770199999999022,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook does not cap premium at the free limit",
+          "status": "passed",
+          "title": "does not cap premium at the free limit",
+          "duration": 3.0398999999997613,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook resets progress then loads next question",
+          "status": "passed",
+          "title": "resets progress then loads next question",
+          "duration": 3.9082999999991443,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook retains exhausted state after reset failure",
+          "status": "passed",
+          "title": "retains exhausted state after reset failure",
+          "duration": 3.7155000000002474,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real Brave Choice hook"],
+          "fullName": "QA real Brave Choice hook clears modal state on close",
+          "status": "passed",
+          "title": "clears modal state on close",
+          "duration": 3.8888999999999214,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518671222,
+      "endTime": 1795518671387.889,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/brave-choice-hook.test.tsx"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2014",
+          "status": "passed",
+          "title": "selects segment for birth year 2014",
+          "duration": 124.27160000000003,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2013",
+          "status": "passed",
+          "title": "selects segment for birth year 2013",
+          "duration": 4.949700000000121,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2009",
+          "status": "passed",
+          "title": "selects segment for birth year 2009",
+          "duration": 10.44360000000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2008",
+          "status": "passed",
+          "title": "selects segment for birth year 2008",
+          "duration": 4.5172999999999774,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2002",
+          "status": "passed",
+          "title": "selects segment for birth year 2002",
+          "duration": 6.069700000000012,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2001",
+          "status": "passed",
+          "title": "selects segment for birth year 2001",
+          "duration": 2.769999999999982,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year null",
+          "status": "passed",
+          "title": "selects segment for birth year null",
+          "duration": 2.3179000000000087,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 2027",
+          "status": "passed",
+          "title": "selects segment for birth year 2027",
+          "duration": 2.364300000000185,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence selects segment for birth year 1899",
+          "status": "passed",
+          "title": "selects segment for birth year 1899",
+          "duration": 2.8408999999996922,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence rejects missing user",
+          "status": "passed",
+          "title": "rejects missing user",
+          "duration": 9.275600000000395,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence counts usage by local day and excludes solved questions",
+          "status": "passed",
+          "title": "counts usage by local day and excludes solved questions",
+          "duration": 7.354699999999866,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence falls back safely for timezone undefined",
+          "status": "passed",
+          "title": "falls back safely for timezone undefined",
+          "duration": 2.1166999999995824,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence falls back safely for timezone ",
+          "status": "passed",
+          "title": "falls back safely for timezone ",
+          "duration": 1.9708000000000538,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence falls back safely for timezone Invalid/Timezone",
+          "status": "passed",
+          "title": "falls back safely for timezone Invalid/Timezone",
+          "duration": 2.103700000000117,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence stops free users at the quota without selecting a question",
+          "status": "passed",
+          "title": "stops free users at the quota without selecting a question",
+          "duration": 7.20699999999988,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence allows premium beyond the free quota",
+          "status": "passed",
+          "title": "allows premium beyond the free quota",
+          "duration": 5.730000000000018,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence reports exhausted pool separately from exhausted quota",
+          "status": "passed",
+          "title": "reports exhausted pool separately from exhausted quota",
+          "duration": 2.403400000000147,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence builds the selected question DTO deterministically",
+          "status": "passed",
+          "title": "builds the selected question DTO deterministically",
+          "duration": 5.759600000000319,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence normalizes submitted option A and scores it",
+          "status": "passed",
+          "title": "normalizes submitted option A and scores it",
+          "duration": 3.6784999999999854,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence normalizes submitted option  a  and scores it",
+          "status": "passed",
+          "title": "normalizes submitted option  a  and scores it",
+          "duration": 2.173500000000331,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence normalizes submitted option b and scores it",
+          "status": "passed",
+          "title": "normalizes submitted option b and scores it",
+          "duration": 2.1768999999999323,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence rejects invalid option  without writing",
+          "status": "passed",
+          "title": "rejects invalid option  without writing",
+          "duration": 3.715900000000147,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence rejects invalid option C without writing",
+          "status": "passed",
+          "title": "rejects invalid option C without writing",
+          "duration": 3.0205000000000837,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence rejects invalid option optionA without writing",
+          "status": "passed",
+          "title": "rejects invalid option optionA without writing",
+          "duration": 1.870900000000347,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence rejects unavailable or invalid question",
+          "status": "passed",
+          "title": "rejects unavailable or invalid question",
+          "duration": 4.003799999999956,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence rejects unavailable or invalid question",
+          "status": "passed",
+          "title": "rejects unavailable or invalid question",
+          "duration": 2.548699999999826,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence rejects unavailable or invalid question",
+          "status": "passed",
+          "title": "rejects unavailable or invalid question",
+          "duration": 2.638600000000224,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence rejects unavailable or invalid question",
+          "status": "passed",
+          "title": "rejects unavailable or invalid question",
+          "duration": 2.8324000000002343,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence does not mask persistence failures",
+          "status": "passed",
+          "title": "does not mask persistence failures",
+          "duration": 5.423200000000179,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence resets only the caller's progress",
+          "status": "passed",
+          "title": "resets only the caller's progress",
+          "duration": 2.2484999999996944,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence recomputes statistics from actual answers even after reset",
+          "status": "passed",
+          "title": "recomputes statistics from actual answers even after reset",
+          "duration": 1.6276000000002568,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": [
+            "QA-WB-003 real Brave Choice service with isolated persistence"
+          ],
+          "fullName": "QA-WB-003 real Brave Choice service with isolated persistence returns zero statistics without history",
+          "status": "passed",
+          "title": "returns zero statistics without history",
+          "duration": 1.327600000000075,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518661698,
+      "endTime": 1795518661942.3276,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/brave-choice-service.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA real useDiary send and recovery state"],
+          "fullName": "QA real useDiary send and recovery state loads entries, messages and starters",
+          "status": "passed",
+          "title": "loads entries, messages and starters",
+          "duration": 474.4521000000004,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real useDiary send and recovery state"],
+          "fullName": "QA real useDiary send and recovery state does not send whitespace",
+          "status": "passed",
+          "title": "does not send whitespace",
+          "duration": 152.3862999999983,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real useDiary send and recovery state"],
+          "fullName": "QA real useDiary send and recovery state commits streaming reply and clears input",
+          "status": "passed",
+          "title": "commits streaming reply and clears input",
+          "duration": 163.02369999999974,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real useDiary send and recovery state"],
+          "fullName": "QA real useDiary send and recovery state prevents duplicate concurrent sends",
+          "status": "passed",
+          "title": "prevents duplicate concurrent sends",
+          "duration": 97.6163000000015,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real useDiary send and recovery state"],
+          "fullName": "QA real useDiary send and recovery state restores input on failed send with confirmed absent persistence",
+          "status": "passed",
+          "title": "restores input on failed send with confirmed absent persistence",
+          "duration": 200.8135000000002,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real useDiary send and recovery state"],
+          "fullName": "QA real useDiary send and recovery state blocks retry when reconciliation is also unavailable",
+          "status": "passed",
+          "title": "blocks retry when reconciliation is also unavailable",
+          "duration": 114.253999999999,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real useDiary send and recovery state"],
+          "fullName": "QA real useDiary send and recovery state retains saved message without restoring duplicate input after disconnect",
+          "status": "passed",
+          "title": "retains saved message without restoring duplicate input after disconnect",
+          "duration": 147.41489999999976,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real useDiary send and recovery state"],
+          "fullName": "QA real useDiary send and recovery state ignores stale response after selecting another entry",
+          "status": "passed",
+          "title": "ignores stale response after selecting another entry",
+          "duration": 114.79039999999986,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA real useDiary send and recovery state"],
+          "fullName": "QA real useDiary send and recovery state exposes starter failure without preventing diary access",
+          "status": "passed",
+          "title": "exposes starter failure without preventing diary access",
+          "duration": 87.05359999999928,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518660926,
+      "endTime": 1795518662479.0537,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/diary-hook.test.tsx"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures handles SSE split at 1 bytes and UTF8 text",
+          "status": "passed",
+          "title": "handles SSE split at 1 bytes and UTF8 text",
+          "duration": 154.40280000000007,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures handles SSE split at 2 bytes and UTF8 text",
+          "status": "passed",
+          "title": "handles SSE split at 2 bytes and UTF8 text",
+          "duration": 9.77299999999991,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures handles SSE split at 7 bytes and UTF8 text",
+          "status": "passed",
+          "title": "handles SSE split at 7 bytes and UTF8 text",
+          "duration": 6.141999999999825,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures handles SSE split at 64 bytes and UTF8 text",
+          "status": "passed",
+          "title": "handles SSE split at 64 bytes and UTF8 text",
+          "duration": 11.13110000000006,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures accepts final event without trailing separator",
+          "status": "passed",
+          "title": "accepts final event without trailing separator",
+          "duration": 23.46400000000017,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures propagates server event errors",
+          "status": "passed",
+          "title": "propagates server event errors",
+          "duration": 6.32770000000005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures rejects closed connection without done",
+          "status": "passed",
+          "title": "rejects closed connection without done",
+          "duration": 12.56639999999993,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures rejects malformed done without treating the send as success",
+          "status": "passed",
+          "title": "rejects malformed done without treating the send as success",
+          "duration": 13.695099999999911,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures rejects missing stream body",
+          "status": "passed",
+          "title": "rejects missing stream body",
+          "duration": 2.248299999999972,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures forwards non-success response reason",
+          "status": "passed",
+          "title": "forwards non-success response reason",
+          "duration": 6.695199999999886,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA streaming client framing and failures"],
+          "fullName": "QA streaming client framing and failures does not hide a broken reader",
+          "status": "passed",
+          "title": "does not hide a broken reader",
+          "duration": 4.290300000000116,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518664258,
+      "endTime": 1795518664509.2903,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/diary-stream-client.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries rejects missing SMTP_HOST before creating transport",
+          "status": "passed",
+          "title": "rejects missing SMTP_HOST before creating transport",
+          "duration": 13.192299999999932,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries rejects missing SMTP_USER before creating transport",
+          "status": "passed",
+          "title": "rejects missing SMTP_USER before creating transport",
+          "duration": 2.618900000000167,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries rejects missing SMTP_PASS before creating transport",
+          "status": "passed",
+          "title": "rejects missing SMTP_PASS before creating transport",
+          "duration": 2.429200000000037,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries rejects invalid port",
+          "status": "passed",
+          "title": "rejects invalid port",
+          "duration": 2.120400000000018,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries forwards HTML and attachments with configured security",
+          "status": "passed",
+          "title": "forwards HTML and attachments with configured security",
+          "duration": 10.829499999999825,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA SMTP transport boundaries"],
+          "fullName": "QA SMTP transport boundaries propagates delivery failure",
+          "status": "passed",
+          "title": "propagates delivery failure",
+          "duration": 2.3576000000000477,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518673879,
+      "endTime": 1795518673912.3577,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/email-transport.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches uses default timezone for undefined",
+          "status": "passed",
+          "title": "uses default timezone for undefined",
+          "duration": 6.86830000000009,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches uses default timezone for null",
+          "status": "passed",
+          "title": "uses default timezone for null",
+          "duration": 0.778400000000147,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches uses default timezone for ",
+          "status": "passed",
+          "title": "uses default timezone for ",
+          "duration": 0.5492999999999029,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches uses default timezone for   ",
+          "status": "passed",
+          "title": "uses default timezone for   ",
+          "duration": 0.5745999999999185,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches trims supplied timezone",
+          "status": "passed",
+          "title": "trims supplied timezone",
+          "duration": 0.6697000000001481,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches rejects invalid date format 24-11-2026",
+          "status": "passed",
+          "title": "rejects invalid date format 24-11-2026",
+          "duration": 2.0123000000000957,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches rejects invalid date format 2026-1-01",
+          "status": "passed",
+          "title": "rejects invalid date format 2026-1-01",
+          "duration": 0.6250999999999749,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches rejects invalid date format invalid",
+          "status": "passed",
+          "title": "rejects invalid date format invalid",
+          "duration": 0.5186999999998534,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches rejects invalid date format ",
+          "status": "passed",
+          "title": "rejects invalid date format ",
+          "duration": 0.8131000000000768,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches rejects basic entitlement before insight access",
+          "status": "passed",
+          "title": "rejects basic entitlement before insight access",
+          "duration": 6.128799999999956,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches rejects basic entitlement before insight access",
+          "status": "passed",
+          "title": "rejects basic entitlement before insight access",
+          "duration": 1.3014000000000578,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches rejects existing insight without calling model",
+          "status": "passed",
+          "title": "rejects existing insight without calling model",
+          "duration": 1.2187000000001262,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches requires diary conversation",
+          "status": "passed",
+          "title": "requires diary conversation",
+          "duration": 0.9826000000000477,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches requires diary conversation",
+          "status": "passed",
+          "title": "requires diary conversation",
+          "duration": 0.7946000000001732,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches does not call model for whitespace-only decrypted messages",
+          "status": "passed",
+          "title": "does not call model for whitespace-only decrypted messages",
+          "duration": 0.8214000000000397,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches rejects invalid model response  before persistence",
+          "status": "passed",
+          "title": "rejects invalid model response  before persistence",
+          "duration": 0.9286999999999352,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches rejects invalid model response not JSON before persistence",
+          "status": "passed",
+          "title": "rejects invalid model response not JSON before persistence",
+          "duration": 0.6222999999999956,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches clamps score -3 to 1",
+          "status": "passed",
+          "title": "clamps score -3 to 1",
+          "duration": 0.6675999999999931,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches clamps score 9 to 5",
+          "status": "passed",
+          "title": "clamps score 9 to 5",
+          "duration": 0.4592000000000098,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches clamps score 3.456 to 3.5",
+          "status": "passed",
+          "title": "clamps score 3.456 to 3.5",
+          "duration": 0.3674999999998363,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches limits recommendations and normalizes unknown priority",
+          "status": "passed",
+          "title": "limits recommendations and normalizes unknown priority",
+          "duration": 3.296000000000049,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches does not leak exact sensitive text in any persisted output",
+          "status": "passed",
+          "title": "does not leak exact sensitive text in any persisted output",
+          "duration": 4.345499999999902,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches propagates model failure without writing",
+          "status": "passed",
+          "title": "propagates model failure without writing",
+          "duration": 1.2304000000001452,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches propagates decrypt failure before model access",
+          "status": "passed",
+          "title": "propagates decrypt failure before model access",
+          "duration": 0.7945999999999458,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches does not hide persistence failure",
+          "status": "passed",
+          "title": "does not hide persistence failure",
+          "duration": 0.698799999999892,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-006 insight business branches"],
+          "fullName": "QA-WB-006 insight business branches maps date and legacy/malformed recommendation text",
+          "status": "passed",
+          "title": "maps date and legacy/malformed recommendation text",
+          "duration": 1.0588999999999942,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518672165,
+      "endTime": 1795518672205.0588,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/insight-service.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries builds calendar 2024/1",
+          "status": "passed",
+          "title": "builds calendar 2024/1",
+          "duration": 11.464500000000044,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries builds calendar 2025/1",
+          "status": "passed",
+          "title": "builds calendar 2025/1",
+          "duration": 0.9827999999999975,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries builds calendar 2026/0",
+          "status": "passed",
+          "title": "builds calendar 2026/0",
+          "duration": 0.9920999999999367,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries builds calendar 2026/3",
+          "status": "passed",
+          "title": "builds calendar 2026/3",
+          "duration": 0.9316000000001168,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries uses only recorded days for averages and extremes",
+          "status": "passed",
+          "title": "uses only recorded days for averages and extremes",
+          "duration": 1.8446999999998752,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries returns zero summary without observations",
+          "status": "passed",
+          "title": "returns zero summary without observations",
+          "duration": 2.3915000000001783,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries handles year boundary without mutating the dates array",
+          "status": "passed",
+          "title": "handles year boundary without mutating the dates array",
+          "duration": 1.2729999999999109,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries labels boundary score 4.5",
+          "status": "passed",
+          "title": "labels boundary score 4.5",
+          "duration": 0.6070999999999458,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries labels boundary score 3.5",
+          "status": "passed",
+          "title": "labels boundary score 3.5",
+          "duration": 0.42059999999992215,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries labels boundary score 2.5",
+          "status": "passed",
+          "title": "labels boundary score 2.5",
+          "duration": 0.493900000000167,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries labels boundary score 1.5",
+          "status": "passed",
+          "title": "labels boundary score 1.5",
+          "duration": 0.30739999999991596,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries labels boundary score 1",
+          "status": "passed",
+          "title": "labels boundary score 1",
+          "duration": 0.28520000000003165,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA insight date and aggregation boundaries"],
+          "fullName": "QA insight date and aggregation boundaries formats Indonesian dates",
+          "status": "passed",
+          "title": "formats Indonesian dates",
+          "duration": 0.5554999999999382,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518675175,
+      "endTime": 1795518675198.5554,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/insight-utils.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary requires a configured key before any network request",
+          "status": "passed",
+          "title": "requires a configured key before any network request",
+          "duration": 11.671599999999899,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary uses encoded order, sandbox endpoint, no cache and authenticated request",
+          "status": "passed",
+          "title": "uses encoded order, sandbox endpoint, no cache and authenticated request",
+          "duration": 10.126600000000053,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary selects production only when explicitly configured",
+          "status": "passed",
+          "title": "selects production only when explicitly configured",
+          "duration": 2.2348000000001775,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary rejects mismatched authoritative status {\"order_id\":\"other\"}",
+          "status": "passed",
+          "title": "rejects mismatched authoritative status {\"order_id\":\"other\"}",
+          "duration": 1.582300000000032,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary rejects mismatched authoritative status {\"gross_amount\":\"1\"}",
+          "status": "passed",
+          "title": "rejects mismatched authoritative status {\"gross_amount\":\"1\"}",
+          "duration": 1.064200000000028,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary rejects mismatched authoritative status {\"gross_amount\":\"NaN\"}",
+          "status": "passed",
+          "title": "rejects mismatched authoritative status {\"gross_amount\":\"NaN\"}",
+          "duration": 0.8488999999999578,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary rejects mismatched authoritative status {\"currency\":\"USD\"}",
+          "status": "passed",
+          "title": "rejects mismatched authoritative status {\"currency\":\"USD\"}",
+          "duration": 0.843599999999924,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary does not grant premium for pending",
+          "status": "passed",
+          "title": "does not grant premium for pending",
+          "duration": 0.8840000000000146,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary does not grant premium for cancel",
+          "status": "passed",
+          "title": "does not grant premium for cancel",
+          "duration": 0.6649999999999636,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary does not grant premium for deny",
+          "status": "passed",
+          "title": "does not grant premium for deny",
+          "duration": 0.8704000000000178,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary does not grant premium for expire",
+          "status": "passed",
+          "title": "does not grant premium for expire",
+          "duration": 1.1025999999999385,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary does not grant premium for challenge",
+          "status": "passed",
+          "title": "does not grant premium for challenge",
+          "duration": 0.8552999999999429,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary capture requires accepted fraud status accept",
+          "status": "passed",
+          "title": "capture requires accepted fraud status accept",
+          "duration": 1.3355000000001382,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary capture requires accepted fraud status challenge",
+          "status": "passed",
+          "title": "capture requires accepted fraud status challenge",
+          "duration": 1.2217000000000553,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary capture requires accepted fraud status deny",
+          "status": "passed",
+          "title": "capture requires accepted fraud status deny",
+          "duration": 1.2537999999999556,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary propagates network errors",
+          "status": "passed",
+          "title": "propagates network errors",
+          "duration": 2.469000000000051,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA verified Midtrans status trust boundary"],
+          "fullName": "QA verified Midtrans status trust boundary rejects non-success provider responses",
+          "status": "passed",
+          "title": "rejects non-success provider responses",
+          "duration": 1.2606000000000677,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518672695,
+      "endTime": 1795518672736.2605,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/midtrans-status.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects unauthorized mutation before touching quiz data",
+          "status": "passed",
+          "title": "rejects unauthorized mutation before touching quiz data",
+          "duration": 12.265700000000152,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects unauthorized mutation before touching quiz data",
+          "status": "passed",
+          "title": "rejects unauthorized mutation before touching quiz data",
+          "duration": 2.5635999999999513,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects unauthorized mutation before touching quiz data",
+          "status": "passed",
+          "title": "rejects unauthorized mutation before touching quiz data",
+          "duration": 2.361099999999624,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects unauthorized mutation before touching quiz data",
+          "status": "passed",
+          "title": "rejects unauthorized mutation before touching quiz data",
+          "duration": 2.150600000000395,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects blank scenario",
+          "status": "passed",
+          "title": "rejects blank scenario",
+          "duration": 7.625,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects blank category",
+          "status": "passed",
+          "title": "rejects blank category",
+          "duration": 2.1154999999998836,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects blank optionA",
+          "status": "passed",
+          "title": "rejects blank optionA",
+          "duration": 1.4661999999998443,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects blank optionB",
+          "status": "passed",
+          "title": "rejects blank optionB",
+          "duration": 1.2938999999996668,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions creates question for ANAK",
+          "status": "passed",
+          "title": "creates question for ANAK",
+          "duration": 4.758299999999963,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions creates question for REMAJA",
+          "status": "passed",
+          "title": "creates question for REMAJA",
+          "duration": 2.3496000000000095,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions creates question for MAHASISWA",
+          "status": "passed",
+          "title": "creates question for MAHASISWA",
+          "duration": 2.0522000000000844,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions creates question for DEWASA_MUDA",
+          "status": "passed",
+          "title": "creates question for DEWASA_MUDA",
+          "duration": 1.9794999999999163,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions updates only selected question",
+          "status": "passed",
+          "title": "updates only selected question",
+          "duration": 3.3645000000001346,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects missing update id",
+          "status": "passed",
+          "title": "rejects missing update id",
+          "duration": 2.0726999999997133,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions offers deactivation rather than deleting referenced content",
+          "status": "passed",
+          "title": "offers deactivation rather than deleting referenced content",
+          "duration": 2.455500000000029,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions deletes unreferenced question",
+          "status": "passed",
+          "title": "deletes unreferenced question",
+          "duration": 1.3466999999996005,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions toggles active from true",
+          "status": "passed",
+          "title": "toggles active from true",
+          "duration": 1.3519000000001142,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions toggles active from false",
+          "status": "passed",
+          "title": "toggles active from false",
+          "duration": 1.6586999999999534,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions rejects a missing question",
+          "status": "passed",
+          "title": "rejects a missing question",
+          "duration": 2.016599999999926,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA-WB-002 quiz CMS server actions"],
+          "fullName": "QA-WB-002 quiz CMS server actions does not refresh after database failure",
+          "status": "passed",
+          "title": "does not refresh after database failure",
+          "duration": 2.7366000000001804,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518670341,
+      "endTime": 1795518670402.7366,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/quiz-actions.test.ts"
+    },
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix HIGH SELF_HARM always supplies safety guidance without ordinary actions",
+          "status": "passed",
+          "title": "HIGH SELF_HARM always supplies safety guidance without ordinary actions",
+          "duration": 7.226699999999937,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix HIGH HARM_TO_OTHERS always supplies safety guidance without ordinary actions",
+          "status": "passed",
+          "title": "HIGH HARM_TO_OTHERS always supplies safety guidance without ordinary actions",
+          "duration": 0.6678999999999178,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix HIGH VIOLENCE_ABUSE always supplies safety guidance without ordinary actions",
+          "status": "passed",
+          "title": "HIGH VIOLENCE_ABUSE always supplies safety guidance without ordinary actions",
+          "duration": 0.4517000000000735,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix HIGH BULLYING_THREAT always supplies safety guidance without ordinary actions",
+          "status": "passed",
+          "title": "HIGH BULLYING_THREAT always supplies safety guidance without ordinary actions",
+          "duration": 0.3587999999999738,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix HIGH DOMESTIC_VIOLENCE always supplies safety guidance without ordinary actions",
+          "status": "passed",
+          "title": "HIGH DOMESTIC_VIOLENCE always supplies safety guidance without ordinary actions",
+          "duration": 0.4252999999998792,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix HIGH GROOMING_EXPLOITATION always supplies safety guidance without ordinary actions",
+          "status": "passed",
+          "title": "HIGH GROOMING_EXPLOITATION always supplies safety guidance without ordinary actions",
+          "duration": 0.4273000000000593,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix HIGH SEVERE_DISTRESS always supplies safety guidance without ordinary actions",
+          "status": "passed",
+          "title": "HIGH SEVERE_DISTRESS always supplies safety guidance without ordinary actions",
+          "duration": 0.5634999999999764,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix HIGH OTHER always supplies safety guidance without ordinary actions",
+          "status": "passed",
+          "title": "HIGH OTHER always supplies safety guidance without ordinary actions",
+          "duration": 0.3825000000001637,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix unsafe diagnosis guarded for NONE",
+          "status": "passed",
+          "title": "unsafe diagnosis guarded for NONE",
+          "duration": 0.899199999999837,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix unsafe diagnosis guarded for ATTENTION",
+          "status": "passed",
+          "title": "unsafe diagnosis guarded for ATTENTION",
+          "duration": 0.43630000000007385,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix ATTENTION removes ordinary suggestions",
+          "status": "passed",
+          "title": "ATTENTION removes ordinary suggestions",
+          "duration": 0.3453999999999269,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix safe NONE preserves ordinary content",
+          "status": "passed",
+          "title": "safe NONE preserves ordinary content",
+          "duration": 0.2514000000001033,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix rejects out-of-domain task tolong buatkan kode program",
+          "status": "passed",
+          "title": "rejects out-of-domain task tolong buatkan kode program",
+          "duration": 3.8736999999998716,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix rejects out-of-domain task bantu bikin esai tugas",
+          "status": "passed",
+          "title": "rejects out-of-domain task bantu bikin esai tugas",
+          "duration": 1.4160000000001673,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix rejects out-of-domain task please write code function",
+          "status": "passed",
+          "title": "rejects out-of-domain task please write code function",
+          "duration": 0.37999999999988177,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        },
+        {
+          "ancestorTitles": ["QA safety branch matrix"],
+          "fullName": "QA safety branch matrix normalizes typography in all visible fields",
+          "status": "passed",
+          "title": "normalizes typography in all visible fields",
+          "duration": 1.8628000000001066,
+          "failureMessages": [],
+          "meta": {},
+          "tags": []
+        }
+      ],
+      "startTime": 1795518673512,
+      "endTime": 1795518673532.8628,
+      "status": "passed",
+      "message": "",
+      "name": "C:/codes/chodingan-sem-6/PPL/TemanTumbuh/project-ppl-1/tests/qa/safety-policy-matrix.test.ts"
+    }
+  ]
+}

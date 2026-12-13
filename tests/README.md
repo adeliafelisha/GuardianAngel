@@ -13,6 +13,14 @@ Folder `tests` berisi automated test untuk memastikan fitur utama TemanTumbuh te
 
 ## Command Utama
 
+## QA Produk Lanjutan
+
+Suite QA terpisah berada di `tests/qa`. Ikuti `tests/qa/README.md` untuk setup PostgreSQL disposable, SMTP lokal, aplikasi QA dan browser nyata. Hasil terkini ada pada `docs/qa-execution-summary.json` dan `docs/testing_planning.doc`; defect aktif dicatat di `docs/qa-findings.md`.
+
+Regresi saat ini sengaja mempertahankan test yang mereproduksi defect. Jangan menyimpulkan produk siap eksternal hanya dari test unit existing. Integrasi DB memakai config opt-in, browser tidak mengintercept endpoint produk, dan live-provider checks tidak otomatis berjalan pada unit suite.
+
+## Command Regresi
+
 Jalankan dari root project:
 
 ```bash

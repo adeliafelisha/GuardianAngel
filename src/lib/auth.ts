@@ -160,21 +160,25 @@ export const auth = betterAuth({
       },
       isPremium: {
         type: "boolean",
+        input: false,
         required: false,
         defaultValue: false,
       },
       currentStreak: {
         type: "number",
+        input: false,
         required: false,
         defaultValue: 0,
       },
       role: {
         type: "string",
+        input: false,
         required: false,
         defaultValue: "user",
       },
       status: {
         type: "string",
+        input: false,
         required: false,
         defaultValue: "Aktif",
       },

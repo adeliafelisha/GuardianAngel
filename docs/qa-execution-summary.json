@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Jakarta",
+  "scope": "Post-fix local QA; live providers not rerun",
+  "results": {
+    "unit": {
+      "passed": 766,
+      "failed": 0,
+      "total": 766
+    },
+    "postgres": {
+      "passed": 7,
+      "failed": 0,
+      "total": 7
+    },
+    "browser": {
+      "passed": 30,
+      "failed": 0,
+      "total": 30
+    }
+  },
+  "baseline": "dev 0e74c165b0afca856bbf2ba5e2486c3ceee9920f",
+  "implementation": "dev working tree after fixes, not a new committed SHA",
+  "catalogStatus": {
+    "PASS": 34,
+    "PARTIAL": 17
+  },
+  "externalReadiness": "LOCAL_REGRESSION_PASSED_EXTERNAL_PLANNED_NOT_PRODUCTION_SIGNOFF",
+  "providers": {
+    "date": "2026-12-01",
+    "aiPassed": 5,
+    "aiTotal": 5,
+    "paymentPassed": 4,
+    "paymentTotal": 4
+  },
+  "coverage": {
+    "date": "2026-11-24",
+    "note": "Historical; not rerun after fixes",
+    "source": "docs/qa-coverage-summary.json"
+  },
+  "remaining": [
+    "PARTIAL variations",
+    "Positive Google OAuth",
+    "Provider settlement",
+    "Human AI review",
+    "External sessions and stakeholder acceptance"
+  ]
+}
