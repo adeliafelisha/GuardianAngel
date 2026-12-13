@@ -3,7 +3,6 @@ import {
   registerSchema,
   registerStep1Schema,
   registerStep2Schema,
-  registerStep3Schema,
   loginSchema,
   forgotPasswordSchema,
   resetPasswordSchema,
@@ -11,8 +10,6 @@ import {
   moodCheckInSchema,
   diaryMessageSchema,
   profileUpdateSchema,
-  parentConsentTokenQuerySchema,
-  parentConsentDecisionSchema,
 } from "@/lib/validations";
 
 describe("lib/validations", () => {
@@ -86,22 +83,6 @@ describe("lib/validations", () => {
         agreeToTerms: false,
       });
       expect(result.success).toBe(false);
-    });
-
-    it("Harus valid dengan parentEmail opsional", () => {
-      const result = registerSchema.safeParse({
-        ...validData,
-        parentEmail: "ortu@example.com",
-      });
-      expect(result.success).toBe(true);
-    });
-
-    it("Harus valid jika parentEmail string kosong", () => {
-      const result = registerSchema.safeParse({
-        ...validData,
-        parentEmail: "",
-      });
-      expect(result.success).toBe(true);
     });
 
     it("Harus lowercase email otomatis", () => {
@@ -195,28 +176,6 @@ describe("lib/validations", () => {
         });
         expect(result.success).toBe(true);
       }
-    });
-  });
-
-  // ─────────────────────────────────────
-  // registerStep3Schema
-  // ─────────────────────────────────────
-  describe("registerStep3Schema", () => {
-    it("Harus valid jika parentEmail diisi dengan benar", () => {
-      const result = registerStep3Schema.safeParse({
-        parentEmail: "ortu@example.com",
-      });
-      expect(result.success).toBe(true);
-    });
-
-    it("Harus valid jika parentEmail kosong", () => {
-      const result = registerStep3Schema.safeParse({ parentEmail: "" });
-      expect(result.success).toBe(true);
-    });
-
-    it("Harus valid jika parentEmail tidak diisi sama sekali", () => {
-      const result = registerStep3Schema.safeParse({});
-      expect(result.success).toBe(true);
     });
   });
 
@@ -436,59 +395,6 @@ describe("lib/validations", () => {
 
     it("Harus gagal jika nama kurang dari 2 karakter", () => {
       const result = profileUpdateSchema.safeParse({ name: "A" });
-      expect(result.success).toBe(false);
-    });
-  });
-
-  // ─────────────────────────────────────
-  // parentConsentTokenQuerySchema
-  // ─────────────────────────────────────
-  describe("parentConsentTokenQuerySchema", () => {
-    it("Harus valid jika token >= 20 karakter", () => {
-      const result = parentConsentTokenQuerySchema.safeParse({
-        token: "a".repeat(20),
-      });
-      expect(result.success).toBe(true);
-    });
-
-    it("Harus gagal jika token kurang dari 20 karakter", () => {
-      const result = parentConsentTokenQuerySchema.safeParse({
-        token: "pendek",
-      });
-      expect(result.success).toBe(false);
-    });
-
-    it("Harus gagal jika token tidak ada", () => {
-      const result = parentConsentTokenQuerySchema.safeParse({});
-      expect(result.success).toBe(false);
-    });
-  });
-
-  // ─────────────────────────────────────
-  // parentConsentDecisionSchema
-  // ─────────────────────────────────────
-  describe("parentConsentDecisionSchema", () => {
-    it("Harus valid jika decision = accept", () => {
-      const result = parentConsentDecisionSchema.safeParse({
-        token: "a".repeat(20),
-        decision: "accept",
-      });
-      expect(result.success).toBe(true);
-    });
-
-    it("Harus valid jika decision = reject", () => {
-      const result = parentConsentDecisionSchema.safeParse({
-        token: "a".repeat(20),
-        decision: "reject",
-      });
-      expect(result.success).toBe(true);
-    });
-
-    it("Harus gagal jika decision bukan accept atau reject", () => {
-      const result = parentConsentDecisionSchema.safeParse({
-        token: "a".repeat(20),
-        decision: "maybe",
-      });
       expect(result.success).toBe(false);
     });
   });

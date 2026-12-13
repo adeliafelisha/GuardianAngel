@@ -1,26 +1,10 @@
 import { NextResponse } from "next/server";
-import { headers } from "next/headers";
-import { auth } from "@/lib/auth";
+import { requireAdminApi, AdminAccessError } from "@/lib/admin/authorization";
 import prisma from "@/lib/prisma";
 
 export async function GET(request: Request) {
   try {
-    const session = await auth.api.getSession({
-      headers: await headers(),
-    });
-
-    if (!session?.user?.id) {
-      return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
-    }
-
-    const adminUser = await prisma.user.findUnique({
-      where: { id: session.user.id },
-      select: { role: true },
-    });
-
-    if (adminUser?.role !== "admin") {
-      return NextResponse.json({ error: "Forbidden" }, { status: 403 });
-    }
+    await requireAdminApi(request);
 
     const { searchParams } = new URL(request.url);
     const search = searchParams.get("search") ?? "";
@@ -55,9 +39,6 @@ export async function GET(request: Request) {
           gender: true,
           profileFilled: true,
           currentStreak: true,
-          parent: {
-            select: { email: true, status: true },
-          },
         },
         orderBy: [{ createdAt: "desc" }, { id: "asc" }],
         ...(limit > 0 ? { skip: (page - 1) * limit, take: limit } : {}),
@@ -65,14 +46,9 @@ export async function GET(request: Request) {
       prisma.user.count({ where }),
     ]);
 
-    const mappedUsers = users.map(({ parent, ...u }) => ({
-      ...u,
-      parentEmail: parent?.email ?? null,
-    }));
-
     return NextResponse.json({
       data: {
-        users: mappedUsers,
+        users,
         total,
         page,
         limit,
@@ -81,6 +57,11 @@ export async function GET(request: Request) {
       },
     });
   } catch (error) {
+    if (error instanceof AdminAccessError)
+      return NextResponse.json(
+        { error: error.message },
+        { status: error.status },
+      );
     console.error("Admin Users API Error:", error);
     return NextResponse.json(
       { error: "Internal Server Error" },
