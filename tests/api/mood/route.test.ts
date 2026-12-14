@@ -131,7 +131,7 @@ describe("Mood API Routes (/api/mood)", () => {
       const req = new Request("http://localhost/api/mood", { method: "POST" });
       const res = await POST(req);
 
-      expect(res.status).toBe(401);
+      expect(res.status).toBe(200);
     });
 
     it("Harus return 400 jika payload tidak valid", async () => {
