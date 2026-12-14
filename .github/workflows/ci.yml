@@ -1,11 +1,7 @@
 name: CI
 run-name: CI by @${{ github.actor }} for [${{ github.sha }}] commit
 
-on:
-  pull_request:
-    branches: [main]
-  push:
-    branches: [main]
+on: [push, pull_request]
 
 jobs:
   ci:
