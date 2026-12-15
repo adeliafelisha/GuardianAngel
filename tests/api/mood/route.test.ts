@@ -131,7 +131,23 @@ describe("Mood API Routes (/api/mood)", () => {
       const req = new Request("http://localhost/api/mood", { method: "POST" });
       const res = await POST(req);
 
-      expect(res.status).toBe(200);
+      expect(res.status).toBe(401);
+    });
+
+    //add-uas = 1. tambah kasus:
+    it("Harus return 400 jika body JSON rusak", async () => {
+      mockGetAuthenticatedUserIdFromRequest.mockResolvedValue("user1");
+
+      const req = new Request("http://localhost/api/mood", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: '{"moodScore":', //data kepotong
+      });
+
+      const res = await POST(req);
+
+      expect(res.status).toBe(400);
+      expect(mockTransaction).not.toHaveBeenCalled();
     });
 
     it("Harus return 400 jika payload tidak valid", async () => {

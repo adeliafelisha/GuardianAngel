@@ -75,7 +75,25 @@ export async function POST(request: Request) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
     }
 
-    const payload = await request.json();
+    //delete
+    //const payload = await request.json();
+
+    //add-uas = 2. fix
+    let payload: unknown;
+
+    try {
+      payload = await request.json();
+    } catch (error) {
+      if (!(error instanceof SyntaxError)) {
+        throw error;
+      }
+
+      return NextResponse.json(
+        { error: "Body request harus berupa JSON yang valid." },
+        { status: 400 },
+      );
+    }
+
     const parsedPayload = moodSubmitSchema.safeParse(payload);
 
     if (!parsedPayload.success) {
