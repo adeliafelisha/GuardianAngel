@@ -285,6 +285,9 @@ model QuizQuestion {
   createdAt            DateTime   @default(now())
   updatedAt            DateTime   @updatedAt
 
+  // Penanda waktu soft delete soal.
+  deletedAt            DateTime?
+
   quizLogs             QuizLog[]
 
   @@index([ageSegment])

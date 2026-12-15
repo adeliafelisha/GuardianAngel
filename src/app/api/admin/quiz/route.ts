@@ -7,6 +7,8 @@ export async function GET() {
     await requireAdminApi();
 
     const questions = await prisma.quizQuestion.findMany({
+      // Tampilkan hanya soal yang belum dihapus.
+      where: { deletedAt: null },
       orderBy: [{ createdAt: "desc" }, { id: "asc" }],
       select: {
         id: true,

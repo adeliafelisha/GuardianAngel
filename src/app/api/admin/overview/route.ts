@@ -25,14 +25,16 @@ export async function GET() {
       prisma.user.count({
         where: { role: { not: "admin" }, status: "Nonaktif" },
       }),
-      prisma.quizQuestion.count({ where: { isActive: true } }),
+      // prisma.quizQuestion.count({ where: { isActive: true } }),
+      prisma.quizQuestion.count({ where: { isActive: true, deletedAt: null } }),
       prisma.user.count({
         where: { role: { not: "admin" }, createdAt: { gte: startOfMonth } },
       }),
       prisma.quizLog.count(),
       prisma.quizQuestion.groupBy({
         by: ["ageSegment"],
-        where: { isActive: true },
+        // where: { isActive: true },
+        where: { isActive: true, deletedAt: null },
         _count: { _all: true },
       }),
     ]);

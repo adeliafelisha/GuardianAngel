@@ -2,7 +2,7 @@
 
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { Prisma } from "@/app/generated/prisma/client";
+// import { Prisma } from "@/app/generated/prisma/client";
 
 import { requireAdmin } from "@/lib/admin/require-admin";
 import prisma from "@/lib/prisma";
@@ -88,13 +88,19 @@ export async function deleteQuizQuestionAction(
   try {
     await requireAdmin();
 
-    await prisma.quizQuestion.delete({ where: { id } });
+    // await prisma.quizQuestion.delete({ where: { id } });
+    const result = await prisma.quizQuestion.updateMany({
+      where: { id, deletedAt: null },
+      data: { deletedAt: new Date() },
+    });
+    if (result.count === 0) return fail("Soal tidak ditemukan");
 
     revalidatePath("/admin/quiz");
     revalidatePath("/admin");
     return ok("Soal berhasil dihapus");
   } catch (e) {
     console.error("deleteQuizQuestionAction:", e);
+    /* Kode lama untuk kegagalan hard delete:
     if (
       e instanceof Prisma.PrismaClientKnownRequestError &&
       e.code === "P2003"
@@ -103,6 +109,7 @@ export async function deleteQuizQuestionAction(
         "Tidak bisa dihapus: Soal ini sudah pernah dijawab oleh pengguna. Silakan gunakan tombol Nonaktifkan sebagai gantinya.",
       );
     }
+    */
     return fail(e instanceof Error ? e.message : "Gagal menghapus soal");
   }
 }

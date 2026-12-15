@@ -226,7 +226,9 @@ export async function submitBraveChoiceAnswerForUser({
     }
 
     const question = await tx.quizQuestion.findUnique({
-      where: { id: questionId },
+      // where: { id: questionId },
+      // Tolak jawaban untuk soal yang sudah dihapus.
+      where: { id: questionId, deletedAt: null },
       select: {
         id: true,
         ageSegment: true,
@@ -362,6 +364,8 @@ async function findRandomAvailableQuestion({
 }) {
   const whereClause: Prisma.QuizQuestionWhereInput = {
     isActive: true,
+    // find random but check if deletedAt is null
+    deletedAt: null,
     ageSegment,
   };
 
@@ -402,6 +406,8 @@ async function checkHasAvailableQuestion({
 }) {
   const whereClause: Prisma.QuizQuestionWhereInput = {
     isActive: true,
+    // check if deletedAt is null
+    deletedAt: null,
     ageSegment,
   };
 
