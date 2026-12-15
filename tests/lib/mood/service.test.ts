@@ -4,6 +4,7 @@ import {
   parseDateString,
   createMoodLog,
   getMoodLogs,
+  formatMoodLogsCsv,
   resetStreakIfMissed,
 } from "@/lib/mood/service";
 import prisma from "@/lib/prisma";
@@ -246,6 +247,78 @@ describe("lib/mood/service", () => {
       const result = await getMoodLogs("user1", "2025-01-01", "Asia/Jakarta");
 
       expect(result).toHaveLength(0);
+    });
+
+    it("Harus mendukung gabungan filter moodScore dan rentang tanggal dari..sampai", async () => {
+      const mockLogs = [
+        {
+          id: "log1",
+          moodScore: 4,
+          createdAt: new Date("2025-01-02T05:00:00Z"),
+        },
+        {
+          id: "log2",
+          moodScore: 2,
+          createdAt: new Date("2025-01-03T05:00:00Z"),
+        },
+        {
+          id: "log3",
+          moodScore: 4,
+          createdAt: new Date("2025-01-10T05:00:00Z"),
+        },
+      ];
+      mockMoodFindMany.mockResolvedValue(mockLogs as never);
+
+      const result = await getMoodLogs("user1", undefined, "Asia/Jakarta", {
+        dari: "2025-01-01",
+        sampai: "2025-01-05",
+        moodScore: 4,
+      });
+
+      expect(mockMoodFindMany).toHaveBeenCalledWith(
+        expect.objectContaining({
+          where: { userId: "user1", moodScore: 4 },
+        }),
+      );
+      expect(result).toHaveLength(1);
+      expect(result[0].id).toBe("log1");
+    });
+  });
+
+  // ─────────────────────────────────────
+  // formatMoodLogsCsv
+  // ─────────────────────────────────────
+  describe("formatMoodLogsCsv", () => {
+    it("Harus menyertakan UTF-8 BOM, baris header, dan escape karakter CSV dengan benar", () => {
+      const csv = formatMoodLogsCsv(
+        [
+          {
+            id: "m1",
+            moodScore: 5,
+            note: 'Senang, lalu "tenang"\nsekali',
+            createdAt: new Date("2026-12-10T05:00:00.000Z"),
+          },
+          {
+            id: "m2",
+            moodScore: 3,
+            note: "=SUM(A1:A2)",
+            createdAt: new Date("2026-12-09T05:00:00.000Z"),
+          },
+        ],
+        "Asia/Jakarta",
+      );
+
+      expect(csv.startsWith("\uFEFF")).toBe(true);
+      const cleanCsv = csv.slice(1);
+      expect(
+        cleanCsv.startsWith("id,tanggal,moodScore,note,createdAt\r\n"),
+      ).toBe(true);
+      expect(cleanCsv).toContain(
+        'm1,2026-12-10,5,"Senang, lalu ""tenang""\nsekali",2026-12-10T05:00:00.000Z',
+      );
+      expect(cleanCsv).toContain(
+        "m2,2026-12-09,3,'=SUM(A1:A2),2026-12-09T05:00:00.000Z",
+      );
     });
   });
 

@@ -6,15 +6,13 @@ import {
   ensureDiaryShellFromMood,
   generateDiaryGreetingFromMood,
 } from "@/lib/diary/service";
-import {
-  moodHistoryQuerySchema,
-  moodSubmitSchema,
-} from "@/lib/mood/validation";
+import { moodSubmitSchema, parseMoodQueryParams } from "@/lib/mood/validation";
 
 /**
  * GET /api/mood
  * Mengambil histori mood check-in dari pengguna yang sedang login.
- * Menerima query string opsional: `?date=YYYY-MM-DD` & `?timezone=Asia/Jakarta`
+ * Menerima query string opsional: `?date=YYYY-MM-DD`, `?dari=YYYY-MM-DD&sampai=YYYY-MM-DD`,
+ * `?moodScore=1..5`, dan `?timezone=Asia/Jakarta`
  */
 export async function GET(request: Request) {
   try {
@@ -25,10 +23,8 @@ export async function GET(request: Request) {
     }
 
     const { searchParams } = new URL(request.url);
-    const parsedQuery = moodHistoryQuerySchema.safeParse({
-      date: searchParams.get("date") || undefined,
-      timezone: searchParams.get("timezone") || undefined,
-    });
+    // Pakai parser dan service yang sama dengan /api/mood/export biar datanya konsisten
+    const parsedQuery = parseMoodQueryParams(searchParams);
 
     if (!parsedQuery.success) {
       return NextResponse.json(
@@ -45,6 +41,11 @@ export async function GET(request: Request) {
       userId,
       parsedQuery.data.date,
       parsedQuery.data.timezone,
+      {
+        dari: parsedQuery.data.dari,
+        sampai: parsedQuery.data.sampai,
+        moodScore: parsedQuery.data.moodScore,
+      },
     );
 
     return NextResponse.json({

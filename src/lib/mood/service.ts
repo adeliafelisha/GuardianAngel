@@ -102,34 +102,109 @@ export async function createMoodLog(data: CreateMoodLogData) {
   });
 }
 
+export interface MoodLogFilters {
+  dari?: string;
+  sampai?: string;
+  moodScore?: number;
+}
+
+// Ambil histori mood user dengan filter opsional (1 tanggal, rentang dari-sampai, dan skor mood)
 export async function getMoodLogs(
   userId: string,
   dateLocalStr?: string,
   timezone?: string,
+  filters?: MoodLogFilters,
 ) {
-  // Jika ada request tangggal spesifik "YYYY-MM-DD"
-  if (dateLocalStr) {
-    // Kita harus mem-filter data yang createdAt-nya kalau diformat jadi dateLocalStr
-    // Solusi termudah karena DB kita kecil, ambil semua yang mendekati atau filter langsung.
-    // Solusi tepat: Range >= start && < end (besok) - Sayangnya ini butuh math timezone.
-    // Supaya akurat tanpa native TZ Prisma extension, ambil semua logs user (krn max 1/hari),
-    // lalu filter di memory.
-    const logs = await prisma.moodLog.findMany({
-      where: { userId },
-      orderBy: { createdAt: "desc" },
-    });
+  const moodScore = filters?.moodScore;
+  const dari = filters?.dari;
+  const sampai = filters?.sampai;
 
-    const tzToUse = timezone || "UTC";
-    return logs.filter(
-      (log) => getLocalDateString(log.createdAt, tzToUse) === dateLocalStr,
-    );
-  }
-
-  // Berikan semua kalau tanpa tanggal (atau pakai pagination nanti)
-  return prisma.moodLog.findMany({
-    where: { userId },
+  const logs = await prisma.moodLog.findMany({
+    where: {
+      userId,
+      ...(moodScore !== undefined ? { moodScore } : {}),
+    },
     orderBy: { createdAt: "desc" },
   });
+
+  // Kalau tidak ada filter apa-apa, langsung balikin semua log
+  const needsDateFilter = Boolean(dateLocalStr || dari || sampai);
+  if (!needsDateFilter && moodScore === undefined) {
+    return logs;
+  }
+
+  const tzToUse = timezone || "UTC";
+
+  return logs.filter((log) => {
+    if (moodScore !== undefined && log.moodScore !== moodScore) {
+      return false;
+    }
+
+    if (needsDateFilter) {
+      // Samakan dulu ke tanggal lokal user biar batas harinya sesuai timezone
+      const localDate = getLocalDateString(log.createdAt, tzToUse);
+
+      if (dateLocalStr && localDate !== dateLocalStr) {
+        return false;
+      }
+      if (dari && localDate < dari) {
+        return false;
+      }
+      if (sampai && localDate > sampai) {
+        return false;
+      }
+    }
+
+    return true;
+  });
+}
+
+function escapeCsvCell(value: string | number | null | undefined): string {
+  const raw = value === null || value === undefined ? "" : String(value);
+  // Kasih petik tunggal di depan kalau teks diawali simbol rumus (=, +, -, @) biar aman di Excel
+  const safeValue = /^[=+\-@\t\r]/.test(raw) ? `'${raw}` : raw;
+
+  // Bungkus pakai tanda kutip ganda kalau ada koma, kutip, atau enter supaya kolomnya tidak berantakan
+  if (/[",\r\n]/.test(safeValue)) {
+    return `"${safeValue.replace(/"/g, '""')}"`;
+  }
+
+  return safeValue;
+}
+
+// Ubah daftar MoodLog jadi teks CSV lengkap dengan baris header buat dibuka di Excel/Sheets
+export function formatMoodLogsCsv(
+  logs: Array<{
+    id: string;
+    moodScore: number;
+    note: string | null;
+    createdAt: Date | string;
+  }>,
+  timezone?: string,
+): string {
+  const tzToUse = timezone || "UTC";
+  const headers = ["id", "tanggal", "moodScore", "note", "createdAt"];
+
+  const rows = logs.map((log) => {
+    const createdAtDate =
+      log.createdAt instanceof Date ? log.createdAt : new Date(log.createdAt);
+    const isValidDate = !Number.isNaN(createdAtDate.getTime());
+    const tanggal = isValidDate
+      ? getLocalDateString(createdAtDate, tzToUse)
+      : "";
+    const createdAtIso = isValidDate ? createdAtDate.toISOString() : "";
+
+    return [
+      escapeCsvCell(log.id),
+      escapeCsvCell(tanggal),
+      escapeCsvCell(log.moodScore),
+      escapeCsvCell(log.note ?? ""),
+      escapeCsvCell(createdAtIso),
+    ].join(",");
+  });
+
+  // Tambah BOM UTF-8 di awal dan pakai CRLF biar Excel langsung baca kolom dan karakternya dengan benar
+  return "\uFEFF" + [headers.join(","), ...rows].join("\r\n");
 }
 
 export async function resetStreakIfMissed(userId: string, timezone: string) {
