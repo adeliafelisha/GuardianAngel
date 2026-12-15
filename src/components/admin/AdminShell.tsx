@@ -65,6 +65,7 @@ const MOBILE_BREAKPOINT = 1024;
 function getActivePage(pathname: string): AdminPage {
   if (pathname.startsWith("/admin/users")) return "users";
   if (pathname.startsWith("/admin/quiz")) return "quiz";
+  if (pathname.startsWith("/admin/soal")) return "quiz"; // FE-1: path untuk ke halaman soal
   if (pathname.startsWith("/admin/safety")) return "safety";
   return "overview";
 }
